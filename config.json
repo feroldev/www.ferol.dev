@@ -1,0 +1,8 @@
+{
+  "languageDefault": "es",
+  "emailjs": {
+    "serviceId": "service_info_feroldev",
+    "templateId": "feroldev_web_contacto",
+    "publicKey": "9BMGzueRGfrp_H2zy"
+  }
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="17"
+   height="17"
+   viewBox="0 0 17 17"
+   version="1.1"
+   preserveAspectRatio="xMidYMid"
+   id="svg1"
+   sodipodi:docname="linkedin.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="41.849196"
+     inkscape:cx="8.4469962"
+     inkscape:cy="8.5425775"
+     inkscape:window-width="1680"
+     inkscape:window-height="981"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1"
+     showguides="true" />
+  <path
+     d="m 14.42567,14.457736 h -2.495079 v -3.907479 c 0,-0.9317674 -0.01609,-2.1312397 -1.297685,-2.1312397 -1.2995225,0 -1.4983425,1.0152018 -1.4983425,2.0634047 v 3.975051 H 6.6394857 V 6.4221286 h 2.3952756 v 1.0981216 h 0.033485 C 9.5566556,6.6851506 10.464791,6.1863729 11.431529,6.2222585 c 2.528856,0 2.995136,1.6634144 2.995136,3.8274225 z M 3.8242207,5.3237582 C 3.0245607,5.3239008 2.376188,4.6757422 2.3760456,3.8760641 2.3759033,3.0763869 3.0240443,2.4279965 3.8237038,2.4278539 4.6233644,2.4277119 5.2717366,3.0758702 5.2718786,3.8755478 5.2719504,4.2595637 5.1194341,4.6278893 4.8479884,4.8994762 4.576491,5.1710641 4.2082357,5.3236871 3.8242207,5.3237582 M 5.0717593,14.457736 H 2.5740819 V 6.4221286 H 5.0717593 Z M 15.669555,0.11077711 H 1.3203098 C 0.64214287,0.10365174 0.08600318,0.64636509 0.07772192,1.3245505 V 15.733627 c 0.0071003,0.678507 0.56410016,1.222305 1.24258788,1.215177 H 15.669555 c 0.679859,0.01083 1.238136,-0.535315 1.247536,-1.215177 V 1.3234998 c -0.0088,-0.6795205 -0.56802,-1.22273103 -1.247536,-1.21388008"
+     fill="#0A66C2"
+     id="icono"
+     style="fill:#ffffff;fill-opacity:1;stroke-width:1"
+     inkscape:label="icono" />
+</svg>

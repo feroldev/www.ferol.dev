@@ -1,0 +1,245 @@
+{
+  "menu": [
+    
+    {
+      "tipo": "grupo",
+      "texto": "acerca",
+      "icono": "acerca-icono",
+      "hijos": [
+        {
+          "tipo": "opcion",
+          "texto": "acerca-presentacion",
+          "icono": "acerca-presentacion-icono",
+          "destino": "content/acerca/presentacion.html"
+        },
+        {
+          "tipo": "opcion",
+          "texto": "acerca-capacidades",
+          "icono": "acerca-capacidades-icono",
+          "destino": "content/acerca/capacidades.html"
+        },
+        {
+          "tipo": "opcion",
+          "texto": "acerca-metodo",
+          "icono": "acerca-metodo-icono",
+          "destino": "content/acerca/metodo.html"
+        }
+      ]
+    },
+
+    {
+      "tipo": "grupo",
+      "texto": "servicios",
+      "icono": "servicios-icono",
+      "hijos": [
+        {
+          "tipo": "subnivel",
+          "texto": "servicios-desarrollo-app",
+          "icono": "servicios-desarrollo-app-icono",
+          "hijos": [
+            {
+              "tipo": "opcion",
+              "texto": "servicios-desarrollo-app-escritorio",
+              "icono": "servicios-desarrollo-app-escritorio-icono",
+              "destino": "content/servicios/desarrollo-app/escritorio.html"
+            },
+            {
+              "tipo": "opcion",
+              "texto": "servicios-desarrollo-app-movil",
+              "icono": "servicios-desarrollo-app-movil-icono",
+              "destino": "content/servicios/desarrollo-app/movil.html"
+            },
+            {
+              "tipo": "opcion",
+              "texto": "servicios-desarrollo-app-smart-tv",
+              "icono": "servicios-desarrollo-app-smart-tv-icono",
+              "destino": "content/servicios/desarrollo-app/smart-tv.html"
+            }
+          ]
+        },
+        {
+          "tipo": "opcion",
+          "texto": "servicios-integracion-sistemas",
+          "icono": "servicios-integracion-sistemas-icono",
+          "destino": "content/servicios/integracion-sistemas.html"
+        },
+        {
+          "tipo": "subnivel",
+          "texto": "servicios-desarrollo-backend",
+          "icono": "servicios-desarrollo-backend-icono",
+          "hijos": [
+            {
+              "tipo": "opcion",
+              "texto": "servicios-desarrollo-backend-api-rest",
+              "icono": "servicios-desarrollo-backend-api-rest-icono",
+              "destino": "content/servicios/desarrollo-backend/api-rest.html"
+            },
+            {
+              "tipo": "opcion",
+              "texto": "servicios-desarrollo-backend-microservicios",
+              "icono": "servicios-desarrollo-backend-microservicios-icono",
+              "destino": "content/servicios/desarrollo-backend/microservicios.html"
+            }
+          ]
+        },
+        {
+          "tipo": "opcion",
+          "texto": "servicios-automatizacion-ti",
+          "icono": "servicios-automatizacion-ti-icono",
+          "destino": "content/servicios/automatizacion-ti.html"
+        },
+        {
+          "tipo": "opcion",
+          "texto": "servicios-desarrollo-web",
+          "icono": "servicios-desarrollo-web-icono",
+          "destino": "content/servicios/desarrollo-web.html"
+        },
+        {
+          "tipo": "opcion",
+          "texto": "servicios-migracion-datos",
+          "icono": "servicios-migracion-datos-icono",
+          "destino": "content/servicios/migracion-datos.html"
+        },
+        {
+          "tipo": "opcion",
+          "texto": "servicios-integracion-ia",
+          "icono": "servicios-integracion-ia-icono",
+          "destino": "content/servicios/integracion-ia.html"
+        },
+        {
+          "tipo": "opcion",
+          "texto": "servicios-consultoria-ti",
+          "icono": "servicios-consultoria-ti-icono",
+          "destino": "content/servicios/consultoria-ti.html"
+        },
+        {
+          "tipo": "opcion",
+          "texto": "servicios-facilitacion-ti",
+          "icono": "servicios-facilitacion-ti-icono",
+          "destino": "content/servicios/facilitacion-ti.html"
+        }
+      ]
+    },
+
+    {
+      "tipo": "grupo",
+      "texto": "productos",
+      "icono": "productos-icono",
+      "hijos": [
+        {
+          "tipo": "subnivel",
+          "texto": "productos-pymapp-framework",
+          "icono": "productos-pymapp-framework-icono",
+          "hijos": [
+            {
+              "tipo": "opcion",
+              "texto": "productos-pymapp-framework-pymapp-framework",
+              "icono": "productos-pymapp-framework-pymapp-framework-icono",
+              "destino": "content/productos/pymapp-framework/pymapp-framework.html"
+            },
+            {
+              "tipo": "opcion",
+              "texto": "productos-pymapp-framework-app-tpl",
+              "icono": "productos-pymapp-framework-app-tpl-icono",
+              "destino": "content/productos/pymapp-framework/app-tpl.html"
+            },
+            {
+              "tipo": "opcion",
+              "texto": "productos-pymapp-framework-svr-tpl",
+              "icono": "productos-pymapp-framework-svr-tpl-icono",
+              "destino": "content/productos/pymapp-framework/svr-tpl.html"
+            },
+            {
+              "tipo": "opcion",
+              "texto": "productos-pymapp-framework-plat-mod",
+              "icono": "productos-pymapp-framework-plat-mod-icono",
+              "destino": "content/productos/pymapp-framework/plat-mod.html"
+            },
+            {
+              "tipo": "opcion",
+              "texto": "productos-pymapp-framework-ui-mod",
+              "icono": "productos-pymapp-framework-ui-mod-icono",
+              "destino": "content/productos/pymapp-framework/ui-mod.html"
+            },
+            {
+              "tipo": "opcion",
+              "texto": "productos-pymapp-framework-feat-mod",
+              "icono": "productos-pymapp-framework-feat-mod-icono",
+              "destino": "content/productos/pymapp-framework/feat-mod.html"
+            },
+            {
+              "tipo": "opcion",
+              "texto": "productos-pymapp-framework-func-mod",
+              "icono": "productos-pymapp-framework-func-mod-icono",
+              "destino": "content/productos/pymapp-framework/func-mod.html"
+            },
+            {
+              "tipo": "opcion",
+              "texto": "productos-pymapp-framework-tool",
+              "icono": "productos-pymapp-framework-tool-icono",
+              "destino": "content/productos/pymapp-framework/tool.html"
+            }
+          ]
+        },
+        {
+          "tipo": "opcion",
+          "texto": "productos-contagro",
+          "icono": "productos-contagro-icono",
+          "destino": "content/productos/contagro.html"
+        },
+        {
+          "tipo": "opcion",
+          "texto": "productos-sgipas",
+          "icono": "productos-sgipas-icono",
+          "destino": "content/productos/sgipas.html"
+        },
+        {
+          "tipo": "opcion",
+          "texto": "productos-financiera",
+          "icono": "productos-financiera-icono",
+          "destino": "content/productos/financiera.html"
+        }
+      ]
+    },
+
+    {
+      "tipo": "grupo",
+      "texto": "incubadora",
+      "icono": "incubadora-icono",
+      "hijos": [
+        {
+          "tipo": "opcion",
+          "texto": "incubadora-que-es",
+          "icono": "incubadora-que-es-icono",
+          "destino": "content/incubadora/que-es.html"
+        },
+        {
+          "tipo": "opcion",
+          "texto": "incubadora-cigotos",
+          "icono": "incubadora-cigotos-icono",
+          "destino": "content/incubadora/cigotos.html"
+        },
+        {
+          "tipo": "subnivel",
+          "texto": "incubadora-embrionarios",
+          "icono": "incubadora-embrionarios-icono",
+          "hijos": [
+            {
+              "tipo": "opcion",
+              "texto": "incubadora-embrionarios-embrionarios",
+              "icono": "incubadora-embrionarios-embrionarios-icono",
+              "destino": "content/incubadora/embrionarios/embrionarios.html"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "tipo": "opcion",
+      "texto": "contacto",
+      "icono": "contacto-icono",
+      "destino": "content/contacto.html"
+    }
+  ]
+}

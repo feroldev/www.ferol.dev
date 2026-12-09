@@ -1,0 +1,14 @@
+{
+  "titulo": "Login de Usuário",
+  "usuarioLabel": "Usuário / e-mail",
+  "passwordLabel": "Senha",
+  "botonLogin": "Login",
+  "olvidoPassword": "Esqueceu sua senha?",
+  "mostrarPassword": "Mostrar senha",
+  "ocultarPassword": "Ocultar senha",
+  "mostrarCorto": "Mostrar",
+  "ocultarCorto": "Ocultar",
+  "errorUsuario": "Insira seu usuário ou e-mail.",
+  "errorPassword": "Insira sua senha.",
+  "errorCredenciales": "Usuário ou senha incorretos."
+}

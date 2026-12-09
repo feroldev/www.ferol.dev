@@ -1,0 +1,26 @@
+{
+  "img-titulo": "res/content/inicio-titulo.png",
+
+  "titulo": "Privacy Policy",
+
+  "parrafo-01": "At { ferol.dev }, we respect the privacy of those who contact us. This page briefly explains what information we receive and how we use it.",
+
+  "subtitulo-01": "Information provided",
+  "parrafo-02": "The contact form asks for an email address and optionally allows providing a name, an organization, and the reason for the inquiry. The message is free-form, so each person decides what information to include.",
+  "parrafo-03": "It is not necessary to provide a real name or additional data to make an initial inquiry.",
+
+  "subtitulo-02": "Use of the information",
+  "parrafo-04": "The information received is used exclusively to manage and respond to inquiries, and to maintain communication related to them. It is not used to send advertising or promotional communications.",
+
+  "subtitulo-03": "Retention and deletion",
+  "parrafo-05": "Messages are kept for as long as they are needed to handle the inquiry or maintain related communication. When they are no longer needed, they are deleted from our records, without prejudice to the copies or records that the technological services used to manage the messages may temporarily keep.",
+
+  "subtitulo-04": "Inquiries and requests",
+  "parrafo-06": "You can request information about the data provided or ask for its deletion by writing to:",
+  "item-01": "<strong>Privacy: </strong><a href=\"mailto:admin@ferol.dev\">admin@ferol.dev</a>",
+  "item-02": "<strong>General contact: </strong><a href=\"mailto:info@ferol.dev\">info@ferol.dev</a>",
+
+  "parrafo-07": "<strong>Data controller: </strong>OLMEDO Fernando R. — { ferol.dev }",
+
+  "volverContacto": "Back to Contact"
+}

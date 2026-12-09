@@ -1,0 +1,88 @@
+<article class="contenido" data-i18n-img-titulo="img-titulo">
+  
+  <p data-i18n-key="parrafo-01">Cada proyecto, necesidad o problema tiene su propio contexto. Si tienes algo en mente, necesitas resolver una situación o quieres explorar una posibilidad, puedes contarnos de qué se trata. No necesitas tener definida una solución ni conocer los aspectos técnicos. Lo importante es que podamos entender qué necesitas y una vez definida juntos evaluemos cómo podemos abordarla.</p>
+  <p>
+    <span data-i18n-key="parrafo-02">Puedes contactarte con nosotros a través del formulario que ves a continuación, después de recibir tu mensaje, lo analizaremos y te responderemos al correo que nos indiques. </span>
+    <span data-i18n-key="correo-alternativo">También puedes escribirnos a </span>
+    <a href="mailto:info@ferol.dev">info@ferol.dev</a>
+  </p>
+  
+  
+  <div class="contacto-panel">
+    <form class="contacto-form" novalidate>
+      <fieldset class="campo-motivo">
+        <legend data-i18n-key="form-motivo">Seleccioná la opción que mejor represente el motivo de tu consulta. *</legend>
+        <div class="motivo-opciones">
+          <label class="motivo-opcion">
+            <input type="radio" name="motivo" value="desarrollo" required>
+            <span data-i18n-key="form-motivo-opcion-1">Desarrollo de software</span>
+          </label>
+          <label class="motivo-opcion">
+            <input type="radio" name="motivo" value="consultoria" required>
+            <span data-i18n-key="form-motivo-opcion-2">Consultoría y asesoramiento</span>
+          </label>
+          <label class="motivo-opcion">
+            <input type="radio" name="motivo" value="problema-tecnico" required>
+            <span data-i18n-key="form-motivo-opcion-3">Problema técnico o necesidad de resolver una situación</span>
+          </label>
+          <label class="motivo-opcion">
+            <input type="radio" name="motivo" value="integracion" required>
+            <span data-i18n-key="form-motivo-opcion-4">Integración de sistemas y automatización</span>
+          </label>
+          <label class="motivo-opcion">
+            <input type="radio" name="motivo" value="colaboracion" required>
+            <span data-i18n-key="form-motivo-opcion-5">Proyecto propio o propuesta de colaboración</span>
+          </label>
+          <label class="motivo-opcion">
+            <input type="radio" name="motivo" value="otro" required>
+            <span data-i18n-key="form-motivo-opcion-6">Otro motivo</span>
+          </label>
+        </div>
+      </fieldset>
+      
+      <div class="contacto-campo">
+        <label class="contacto-label" for="contacto-nombre" data-i18n-key="form-nombre">Nombre *</label>
+        <input class="contacto-input" id="contacto-nombre" name="nombre" type="text" autocomplete="name" required>
+      </div>
+      
+      <div class="contacto-campo">
+        <label class="contacto-label" for="contacto-organizacion" data-i18n-key="form-organizacion">Organización / Empresa</label>
+        <input class="contacto-input" id="contacto-organizacion" name="organizacion" type="text" autocomplete="organization">
+      </div>
+      
+      <div class="contacto-campo">
+        <label class="contacto-label" for="contacto-correo" data-i18n-key="form-correo">Correo electrónico *</label>
+        <input class="contacto-input" id="contacto-correo" name="correo" type="email" autocomplete="email" required>
+      </div>
+      
+      <div class="contacto-campo">
+        <label class="contacto-label" for="contacto-mensaje" data-i18n-key="form-mensaje">Cuéntanos de qué se trata *</label>
+        <textarea class="contacto-textarea" id="contacto-mensaje" name="mensaje" rows="6" required></textarea>
+      </div>
+      
+      <p class="contacto-honeypot" aria-hidden="true">
+        <label>No completar este campo <input type="text" name="sitio" tabindex="-1" autocomplete="off"></label>
+      </p>
+      
+      <p class="contacto-mensaje" id="contacto-mensaje-alert" role="alert" hidden></p>
+      
+      <button type="submit" class="contacto-boton" data-i18n-key="boton-enviar">Enviar mensaje</button>
+      
+      <p class="contacto-campos-obligatorios" data-i18n-key="campos-obligatorios">* Campos obligatorios.</p>
+    </form>
+    
+    <div class="contacto-confirmacion" id="contacto-confirmacion" role="alert" tabindex="-1" hidden>
+      <h2 data-i18n-key="confirmacion-titulo">¡Mensaje recibido!</h2>
+      <p data-i18n-key="confirmacion-mensaje-1">Gracias por ponerte en contacto con { ferol.dev }.</p>
+      <p data-i18n-key="confirmacion-mensaje-2">Tu mensaje llegó correctamente. Vamos a revisarlo y te responderemos al correo electrónico que indicaste.</p>
+      <p data-i18n-key="confirmacion-mensaje-3">Si no ves nuestra respuesta en unos días, revisa la carpeta de correo no deseado.</p>
+      <button type="button" class="contacto-boton" data-accion="contacto-reintentar" data-i18n-key="enviar-otro">Enviar otro mensaje</button>
+    </div>
+    
+    <p>
+      <span data-i18n-key="nota-politica-privacidad">Al enviar el mensaje, se autoriza el tratamiento de la información proporcionada para gestionar y responder su consulta, de acuerdo con nuestra </span>
+      <button type="button" class="enlace-interno" data-destino="content/privacidad.html" data-i18n-key="enlace-privacidad">Política de privacidad</button>
+    </p>
+  </div>
+  
+</article>

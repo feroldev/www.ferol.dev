@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="27"
+   height="30"
+   viewBox="0 0 27 30"
+   fill="none"
+   stroke="currentColor"
+   stroke-width="2"
+   stroke-linecap="round"
+   stroke-linejoin="round"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="servicios-desarrollo-app-tv.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showguides="true"
+     inkscape:zoom="21.537294"
+     inkscape:cx="13.998973"
+     inkscape:cy="13.906111"
+     inkscape:window-width="1680"
+     inkscape:window-height="981"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <g
+     id="icono"
+     inkscape:label="icono"
+     transform="matrix(0.96779993,0,0,0.96878645,0.52339016,0.45073767)"
+     style="stroke-width:2.06549">
+    <path
+       fill="currentColor"
+       fill-rule="evenodd"
+       d="m 15.937862,22.488906 v 1.589969 h 4.754313 c 1.462864,0 1.462864,1.16339 0,1.16339 H 6.0635231 c -1.4628651,0 -1.4628651,-1.16339 0,-1.16339 h 4.7543119 v -1.590743 c 0.08194,-0.0065 5.120027,7.74e-4 5.120027,7.74e-4 z"
+       clip-rule="evenodd"
+       id="path3"
+       sodipodi:nodetypes="ccssssccc"
+       style="fill:#2c2c2c;fill-opacity:1;stroke:#2c2c2c;stroke-width:0.619647;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:label="path3" />
+    <path
+       id="path2"
+       d="M 3.8641723,7.9578835 H 22.876637 c 1.316612,0 2.376557,0.7973054 2.376557,1.787678 v 9.8322135 c 0,0.990371 -1.059945,1.787675 -2.376557,1.787675 H 3.8641723 c -1.316613,0 -2.3765578,-0.797304 -2.3765578,-1.787675 V 9.7455615 c 0,-0.9903726 1.0599448,-1.787678 2.3765578,-1.787678 z"
+       style="fill:none;stroke:#2c2c2c;stroke-width:2.06549;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:label="path2" />
+    <path
+       d="M 17.582009,3.6386325 13.416833,7.6348053 9.2516591,3.6386325"
+       id="path1"
+       style="fill:none;fill-opacity:1;stroke:#2c2c2c;stroke-width:1.65238;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:label="path1" />
+  </g>
+</svg>

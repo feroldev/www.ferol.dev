@@ -1,0 +1,15 @@
+{
+  "img-titulo": "res/content/user-login-titulo.png",
+  "titulo": "Login de Usuario",
+  "usuarioLabel": "Usuario / correo",
+  "passwordLabel": "Contraseña",
+  "botonLogin": "Login",
+  "olvidoPassword": "¿Olvidaste tu contraseña?",
+  "mostrarPassword": "Mostrar contraseña",
+  "ocultarPassword": "Ocultar contraseña",
+  "mostrarCorto": "Mostrar",
+  "ocultarCorto": "Ocultar",
+  "errorUsuario": "Ingrese su usuario o correo.",
+  "errorPassword": "Ingrese su contraseña.",
+  "errorCredenciales": "Usuario o contraseña incorrectos."
+}

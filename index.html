@@ -1,27 +1,121 @@
 <!DOCTYPE html>
 <html lang="es">
+
+
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{ ferol.dev }</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: system-ui, sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      height: 100vh;
-      background: #0f172a;
-      color: #f8fafc;
-    }
-    h1 {
-      font-size: 2.5rem;
-      text-align: center;
-    }
-  </style>
+  <title>{ ferol.dev } — Desarrollo, Integración y Soluciones</title>
+  <meta name="description" content="Desarrollo de software, integración de sistemas y soluciones tecnológicas. Conocé los servicios, productos y proyectos de {ferol.dev}." />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
+
+
+
 <body>
-  <h1>¡Hola! Esto es ferol.dev<br><small>Página en construcción</small></h1>
+  <a class="salto-contenido" href="#lienzo" data-i18n-key="saltarContenido">Saltar al contenido</a>
+  
+  <svg class="svg-definiciones" aria-hidden="true" focusable="false">
+    <defs>
+      <path id="icono-chevron" d="M9 6l6 6-6 6" />
+    </defs>
+  </svg>
+  
+  <aside class="panel-lateral" id="panel-lateral" tabindex="-1" data-i18n-key="labelPanel" data-i18n-atributo="aria-label" aria-label="Panel lateral">
+    <button type="button" class="hexagono-central" data-i18n-key="irInicio" data-i18n-atributo="title aria-label" title="Ir al inicio" aria-label="Ir al inicio">
+      <svg class="hex" viewBox="0 0 237 262.00001" aria-hidden="true" focusable="false">
+        <use href="res/GUI/hexagono_central.svg#hexagono" />
+      </svg>
+    </button>
+    
+    <div class="banda-panel"></div>
+    
+    <nav class="franja-menu" id="franja-menu" data-i18n-key="labelMenu" data-i18n-atributo="aria-label" aria-label="Menú de navegación"></nav>
+    
+    <div class="banda-panel"></div>
+    
+    <div class="hexagonos-secundarios">
+      <button type="button" class="hex-secundario hex-user-login" data-i18n-key="userLogin" data-i18n-atributo="title aria-label" title="Login de usuario" aria-label="Login de usuario">
+        <svg class="hex" viewBox="0 -0.45 81.000002 89.999999" aria-hidden="true" focusable="false">
+          <use href="res/GUI/hexagono_secundario.svg#hexagono" />
+        </svg>
+        <svg class="icono-user-login" viewBox="0 -0.45 81.000002 89.999999" aria-hidden="true" focusable="false">
+          <use href="res/GUI/user-login.svg#icono" />
+        </svg>
+      </button>
+
+      <button type="button" class="hex-secundario" data-i18n-key="bot" data-i18n-atributo="title aria-label" title="ferol.bot.." aria-label="ferol.bot.." disabled>
+        <svg class="hex" viewBox="0 -0.45 81.000002 89.999999" aria-hidden="true" focusable="false">
+          <use href="res/GUI/hexagono_secundario.svg#hexagono" />
+        </svg>
+<svg class="icono-bot" viewBox="0 -0.45 81.000002 89.999999" aria-hidden="true" focusable="false">
+          <use href="res/GUI/ferol-bot.svg#icono" />
+        </svg>
+      </button>
+    </div>
+  </aside>
+  
+  <div class="zona-principal">
+    <header class="barra-superior">
+      <img class="titulo-contenido" alt="" />
+    </header>
+    
+    <div class="banda banda-superior"></div>
+    
+    <main class="lienzo" id="lienzo" tabindex="-1" aria-live="polite"></main>
+    
+    <div class="banda banda-inferior"></div>
+    
+    <footer class="barra-inferior">
+      <div class="grupo-a">
+        <div class="selector-idioma">
+         <button type="button" class="control" id="boton-idioma" data-i18n-key="idioma" data-i18n-atributo="title" title="Cambiar idioma" aria-haspopup="menu" aria-expanded="false">
+          <svg class="icono" viewBox="0 0 17 17" aria-hidden="true" focusable="false"><use href="res/GUI/idioma.svg#icono" data-i18n-img="idioma-icono" /></svg>
+          <span class="texto">ES</span>
+         </button>
+        
+         <ul class="opciones-idioma" id="opciones-idioma" hidden>
+          <li>
+            <button type="button" class="opcion-idioma" data-idioma="es">Español</button>
+          </li>
+          <li>
+            <button type="button" class="opcion-idioma" data-idioma="en">English</button>
+          </li>
+          <li>
+            <button type="button" class="opcion-idioma" data-idioma="pt">Português</button>
+          </li>
+         </ul>
+        </div>
+      </div>
+      
+      <div class="grupo-b">
+        <a class="control" href="https://github.com/feroldev" target="_blank" rel="noopener noreferrer" data-i18n-key="github" data-i18n-atributo="title" title="GitHub">
+          <svg class="icono" viewBox="0 0 17 17" aria-hidden="true" focusable="false"><use href="res/GUI/github.svg#icono" data-i18n-img="github-icono" /></svg>
+        </a>
+        <a class="control" href="https://www.linkedin.com/in/feroldev/" target="_blank" rel="noopener noreferrer" data-i18n-key="linkedin" data-i18n-atributo="title" title="LinkedIn">
+          <svg class="icono" viewBox="0 0 17 17" aria-hidden="true" focusable="false"><use href="res/GUI/linkedin.svg#icono" data-i18n-img="linkedin-icono" /></svg>
+        </a>
+        <a class="control" href="mailto:info@ferol.dev" data-i18n-key="correo" data-i18n-atributo="title" title="Correo">
+          <svg class="icono" viewBox="0 0 17 17" aria-hidden="true" focusable="false"><use href="res/GUI/mail.svg#icono" data-i18n-img="correo-icono" /></svg>
+        </a>
+      </div>
+
+      <div class="grupo-c">
+        <span class="copyright">Copyright © 1999-2026 OLMEDO Fernando R. - { f }</span>
+      </div>
+    </footer>
+  </div>
+  
+  <button type="button" class="boton-panel" id="boton-panel" data-i18n-key="abrirPanel" data-i18n-atributo="aria-label" aria-label="Abrir panel lateral" aria-controls="panel-lateral" aria-expanded="false">
+    <svg class="icono-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icono-chevron" /></svg>
+  </button>
+  
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
 </body>
+
+
+
 </html>

@@ -1,0 +1,27 @@
+{
+  "img-titulo": "res/content/incubadora/que-es-titulo_en.png",
+
+  "subtitulo-01": "Ideas that begin to take shape",
+  "parrafo-01": "The { ferol.dev } Incubator is a space dedicated to exploring ideas and giving them the opportunity to become concrete projects.",
+  "parrafo-02": "Not all ideas are born with a defined scope, a clear technical solution, or a development plan. Some emerge from an observed need, a recurring difficulty, a possibility of improving something, or simply a question worth exploring.",
+  "parrafo-03": "Instead of discarding those ideas because they are still underdeveloped, the Incubator makes it possible to identify them, describe them, and evaluate how they might evolve.",
+
+  "subtitulo-02": "From an idea to a project",
+  "parrafo-04": "Initiatives are presented according to the degree of development they have reached:",
+  "item-01": "<strong>Cigotos:</strong> ideas in their initial state. It briefly describes what need, problem, or opportunity was identified and what one possible way of addressing it might be. They do not require a defined solution or any technical decisions to have been made.",
+  "item-02": "<strong>Embryonic Projects:</strong> ideas that have advanced far enough to become projects with a more concrete development intention. They have a description and a structure consistent with their characteristics, although they can still change, grow, shrink, or even stop.",
+  "parrafo-05": "This classification represents the state of evolution of each initiative, not a guarantee that it will become a finished product.",
+
+  "subtitulo-03": "Exploring is also part of the process",
+  "parrafo-06": "An idea can give rise to a small tool, a reusable library, a script, an application, a service, or a broader initiative. It can also serve to test a technology, validate a possibility, or learn something useful in other projects.",
+  "parrafo-07": "That is why not all initiatives aim to become commercial products or need to follow the same path. Some may move forward quickly; others will require more analysis, remain in exploration, or be discarded when it becomes clear that continuing is not worthwhile.",
+  "parrafo-08": "The Incubator does not seek to accumulate projects or present every idea as a promise. Its purpose is to make the process of exploration and development visible, share initiatives as they evolve, and show how a possibility can turn —or not— into something concrete.",
+
+  "subtitulo-04": "An evolving space",
+  "parrafo-09": "The contents of this section may change as ideas are reviewed and projects move forward. The descriptions reflect the known state of each initiative and should not be interpreted as definitive specifications or as delivery commitments.",
+
+
+
+  "incubadora-cigotos-boton": "Explore the Cigotos..",
+  "incubadora-embrionarios-boton": "Learn about the Embryonic Projects.."
+}

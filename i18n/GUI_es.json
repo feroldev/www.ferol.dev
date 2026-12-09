@@ -1,0 +1,17 @@
+{
+  "labelPanel": "Panel lateral",
+  "labelMenu": "Menú de navegación",
+  "irInicio": "Ir al inicio",
+  "bot": "ferol.bot..",
+  "abrirPanel": "Abrir panel lateral",
+  "idioma": "Cambiar idioma",
+  "github": "GitHub",
+  "linkedin": "LinkedIn",
+  "correo": "Correo",
+  "saltarContenido": "Saltar al contenido",
+  "userLogin": "Login de usuario",
+  "idioma-icono": "res/GUI/idioma.svg#icono",
+  "github-icono": "res/GUI/github.svg#icono",
+  "linkedin-icono": "res/GUI/linkedin.svg#icono",
+  "correo-icono": "res/GUI/mail.svg#icono"
+}

@@ -1,0 +1,27 @@
+{
+  "img-titulo": "res/content/incubadora/que-es-titulo_pt.png",
+
+  "subtitulo-01": "Ideias que começam a tomar forma",
+  "parrafo-01": "A Incubadora do { ferol.dev } é um espaço dedicado a explorar ideias e dar-lhes a oportunidade de se tornarem projetos concretos.",
+  "parrafo-02": "Nem todas as ideias nascem com um escopo definido, uma solução técnica clara ou um plano de desenvolvimento. Algumas surgem a partir de uma necessidade observada, uma dificuldade recorrente, uma possibilidade de melhorar algo ou simplesmente uma pergunta que vale a pena explorar.",
+  "parrafo-03": "Em vez de descartar essas ideias por ainda estarem pouco desenvolvidas, a Incubadora permite identificá-las, descrevê-las e avaliar como poderiam evoluir.",
+
+  "subtitulo-02": "De uma ideia a um projeto",
+  "parrafo-04": "As iniciativas são apresentadas de acordo com o grau de desenvolvimento que alcançaram:",
+  "item-01": "<strong>Cigotos:</strong> ideias em estado inicial. Descreve-se brevemente qual necessidade, problema ou oportunidade se identificou e qual poderia ser uma forma de abordá-la. Não exigem ter uma solução definida nem decisões técnicas tomadas.",
+  "item-02": "<strong>Embrionários:</strong> ideias que avançaram o suficiente para se tornarem projetos com uma intenção de desenvolvimento mais concreta. Contam com uma descrição e uma estrutura condizentes com suas características, embora ainda possam mudar, crescer, se reduzir ou até mesmo parar.",
+  "parrafo-05": "Essa classificação representa o estado de evolução de cada iniciativa, não uma garantia de que ela se tornará um produto terminado.",
+
+  "subtitulo-03": "Explorar também faz parte do processo",
+  "parrafo-06": "Uma ideia pode dar origem a uma ferramenta pequena, uma biblioteca reutilizável, um script, uma aplicação, um serviço ou uma iniciativa de maior alcance. Também pode servir para testar uma tecnologia, validar uma possibilidade ou aprender algo que seja útil em outros projetos.",
+  "parrafo-07": "Por isso, nem todas as iniciativas têm como objetivo se tornarem produtos comerciais nem precisam seguir o mesmo percurso. Algumas podem avançar rapidamente; outras exigirão mais análise, permanecerão em exploração ou serão descartadas quando se verificar que não vale a pena continuar.",
+  "parrafo-08": "A Incubadora não busca acumular projetos nem apresentar cada ideia como uma promessa. Seu propósito é tornar visível o processo de exploração e desenvolvimento, compartilhar iniciativas em evolução e mostrar como uma possibilidade pode se transformar —ou não— em algo concreto.",
+
+  "subtitulo-04": "Um espaço em evolução",
+  "parrafo-09": "Os conteúdos desta seção podem mudar à medida que as ideias são revisadas e os projetos avançam. As descrições refletem o estado conhecido de cada iniciativa e não devem ser interpretadas como especificações definitivas nem como compromissos de entrega.",
+
+
+
+  "incubadora-cigotos-boton": "Explorar os Cigotos..",
+  "incubadora-embrionarios-boton": "Conhecer os Embrionários.."
+}

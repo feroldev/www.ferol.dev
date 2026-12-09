@@ -1,0 +1,181 @@
+<article class="contenido" data-i18n-img-titulo="img-titulo">
+
+  <p data-i18n-key="parrafo-01">Hay tareas que necesitan trabajar directamente sobre el equipo, leer y escribir sus archivos, controlar un dispositivo conectado, procesar grandes volúmenes de datos o seguir funcionando cuando falla la conexión. Un sitio o una aplicación web no puede hacer todo eso por las restricciones propias del navegador, y una aplicación móvil tiene sus propios límites de recursos y de plataforma. Cuando una necesidad cae de ese lado, una aplicación de escritorio es una alternativa a evaluar.</p>
+  <p data-i18n-key="parrafo-02">Una aplicación de escritorio es un programa que se instala y se ejecuta sobre el sistema operativo de una computadora —Windows, macOS o Linux— sin depender de un navegador ni, necesariamente, de una conexión permanente. El desarrollo de aplicaciones de escritorio es el trabajo técnico que permite crear, mantener y hacer evolucionar ese tipo de programas. No se trata solo de elegir un lenguaje o un framework, combina la interfaz, la lógica, el manejo de datos, la integración con el sistema y la comunicación con el hardware cuando el caso lo requiere.</p>
+  <span style="white-space: nowrap; display: inline-block;">
+    <button type="button" class="boton-seccion" data-scroll-to="en-pocas-palabras" data-i18n-key="pocas-palabras-subtitulo" data-i18n-atributo="aria-label title" aria-label="En pocas palabras" title="En pocas palabras">
+      <img src="res/content/en-pocas-palabras-boton.svg" alt="">
+    </button>
+    <button type="button" class="boton-seccion" data-scroll-to="preguntas-frecuentes" data-i18n-key="preguntas-frecuentes-subtitulo" data-i18n-atributo="aria-label title" aria-label="Preguntas frecuentes" title="Preguntas frecuentes">
+      <img src="res/content/preguntas-frecuentes-boton.svg" alt="">
+    </button>
+  </span>
+
+  <h2 data-i18n-key="subtitulo-01">Cuándo suele aparecer esta necesidad</h2>
+  <p data-i18n-key="parrafo-03">Algunas situaciones en las que suele considerarse el desarrollo de una aplicación de escritorio:</p>
+  <ul>
+    <li data-i18n-key="item-01">El programa tiene que seguir funcionando sin conexión a internet.</li>
+    <li data-i18n-key="item-02">Tiene que hacer trabajo pesado, procesar, calcular, renderizar o manejar grandes volúmenes de datos en el propio equipo.</li>
+    <li data-i18n-key="item-03">Tiene que comunicarse con hardware o periféricos, impresoras, escáneres, lectores, instrumentos o maquinaria.</li>
+    <li data-i18n-key="item-04">Necesita leer y escribir archivos del equipo o de la red local.</li>
+    <li data-i18n-key="item-05">Una herramienta que hoy funciona en una computadora quedó obsoleta, depende de una tecnología que se está dejando de usar o ya no se puede mantener.</li>
+    <li data-i18n-key="item-06">Hay que distribuir el mismo programa a muchos puestos de trabajo, con instalación y actualización controladas.</li>
+    <li data-i18n-key="item-07">Una aplicación web o móvil llegó a su límite por rendimiento, por acceso al dispositivo o por el tipo de tarea.</li>
+    <li data-i18n-key="item-08">Se está por empezar algo nuevo y hay que decidir qué tipo de aplicación conviene.</li>
+  </ul>
+  <p data-i18n-key="parrafo-04">Que existan estas señales no implica que la respuesta sea siempre desarrollar una aplicación de escritorio. Es el punto de partida para analizar qué conviene hacer.</p>
+
+  <h2 data-i18n-key="subtitulo-02">Qué es una aplicación de escritorio</h2>
+  <p data-i18n-key="parrafo-05">La diferencia principal con una aplicación web está en dónde vive el programa. Una aplicación web se aloja en un servidor y llega al usuario a través del navegador. Una aplicación de escritorio se instala en el equipo que se está usando.</p>
+  <p data-i18n-key="parrafo-06">Esa ubicación determina lo que el programa puede hacer. Al ejecutarse sobre el sistema operativo, una aplicación de escritorio puede acceder a los archivos del equipo, controlar dispositivos conectados y aprovechar los recursos de la máquina, memoria, procesador y, cuando corresponde, la placa de video. También puede seguir trabajando cuando falla la conexión.</p>
+  <p data-i18n-key="parrafo-07">No todas las tareas necesitan eso. Un navegador funciona dentro de un entorno aislado que, por seguridad, no puede leer archivos ni controlar dispositivos sin permisos explícitos. Esa restricción es válida y protege al usuario, pero también marca el techo de lo que una aplicación web puede hacer. El escritorio gana en acceso y capacidad; la web gana en alcance, porque se abre desde cualquier equipo con un enlace. Una aplicación móvil queda en un punto intermedio, con sus propios límites de pantalla y de recursos y con las reglas de las tiendas de aplicaciones.</p>
+  <p data-i18n-key="parrafo-08">Hay tareas que se apoyan en esa capacidad del escritorio, editar video o audio, modelar en 3D, programar, operar maquinaria, procesar grandes conjuntos de datos o trabajar en un punto de venta. No toda aplicación pesada necesita el escritorio, pero cuando el requisito más exigente del caso pasa por el equipo o por un dispositivo conectado, el escritorio es el terreno donde ese requisito puede cumplirse.</p>
+
+  <h2 data-i18n-key="subtitulo-03">Nativo o multiplataforma</h2>
+  <p data-i18n-key="parrafo-09">Una de las decisiones que más condiciona el trabajo es si el programa se construye una sola vez para varios sistemas o por separado para cada uno.</p>
+  <ul>
+    <li data-i18n-key-html="item-09"><strong>Nativo (una plataforma a la vez):</strong> Cada versión se escribe específicamente para Windows, macOS o Linux. Obtiene el máximo aprovechamiento del sistema y puede usar funciones propias de cada plataforma.</li>
+    <li data-i18n-key-html="item-10"><strong>Multiplataforma (una base de código):</strong> Una única base se adapta para ejecutarse en más de un sistema. Crear y mantener cuesta menos, a cambio de renunciar a algo de rendimiento o a alguna función puntual de una plataforma.</li>
+  </ul>
+  <p data-i18n-key="parrafo-10">Ningún enfoque gana en abstracto; depende del caso. Una herramienta exigente, usada por un sector acotado, suele convenir nativa, porque el rendimiento extra se nota. Un programa que debe llegar a todo un organismo con equipos variados suele convenir multiplataforma, porque mantener una versión que funciona es más realista que sostener tres. La decisión se toma en función de cuántos sistemas hay que cubrir, de quién va a mantener el programa después y de qué tan profunda es la interacción con cada plataforma, no por preferencia tecnológica.</p>
+
+  <h2 data-i18n-key="subtitulo-04">Qué podemos hacer</h2>
+  <p data-i18n-key="parrafo-11">A grandes rasgos, nuestro trabajo en este tipo de proyectos puede incluir:</p>
+  <ul>
+    <li data-i18n-key="item-11">Relevar la necesidad, el objetivo y quiénes van a usar el programa.</li>
+    <li data-i18n-key="item-12">Definir el alcance y evaluar si conviene una aplicación de escritorio u otra alternativa.</li>
+    <li data-i18n-key="item-13">Diseñar la solución, estructura, pantallas y flujos principales.</li>
+    <li data-i18n-key="item-14">Implementar la interfaz y la lógica del programa.</li>
+    <li data-i18n-key="item-15">Resolver el acceso a archivos, a datos locales y a bases de datos o servicios remotos.</li>
+    <li data-i18n-key="item-16">Integrar el programa con equipos, periféricos o servicios cuando el caso lo requiere.</li>
+    <li data-i18n-key="item-17">Preparar la instalación y la distribución para los sistemas que corresponda.</li>
+    <li data-i18n-key="item-18">Definir cómo se actualiza el programa en los equipos donde esté instalado.</li>
+    <li data-i18n-key="item-19">Prever cómo el programa informa de sus fallos, algo que importa cuando no se puede acceder al equipo del usuario.</li>
+    <li data-i18n-key="item-20">Probar el funcionamiento en distintos sistemas, configuraciones y escenarios de uso.</li>
+    <li data-i18n-key="item-21">Documentar lo construido y dejarlo preparado para su mantenimiento.</li>
+    <li data-i18n-key="item-22">Mejorar, modernizar o reutilizar una aplicación existente.</li>
+  </ul>
+  <span style="white-space: nowrap; display: inline-block;">
+    <button type="button" class="boton-seccion" data-scroll-to="en-pocas-palabras" data-i18n-key="pocas-palabras-subtitulo" data-i18n-atributo="aria-label title" aria-label="En pocas palabras" title="En pocas palabras">
+      <img src="res/content/en-pocas-palabras-boton.svg" alt="">
+    </button>
+    <button type="button" class="boton-seccion" data-scroll-to="preguntas-frecuentes" data-i18n-key="preguntas-frecuentes-subtitulo" data-i18n-atributo="aria-label title" aria-label="Preguntas frecuentes" title="Preguntas frecuentes">
+      <img src="res/content/preguntas-frecuentes-boton.svg" alt="">
+    </button>
+  </span>
+
+  <h2 data-i18n-key="subtitulo-05">Cómo suele ser el proceso</h2>
+  <p data-i18n-key="parrafo-12">El proceso no es una receta fija y rara vez es lineal, pero en términos generales suele incluir estas etapas:</p>
+  <ul>
+    <li data-i18n-key-html="item-23"><strong>Relevamiento y definición:</strong> entender el problema, los objetivos, quiénes usan el programa y qué debe permitir hacer.</li>
+    <li data-i18n-key-html="item-24"><strong>Análisis de viabilidad y alternativas:</strong> evaluar si conviene una aplicación de escritorio, con qué enfoque y qué restricciones hay que respetar.</li>
+    <li data-i18n-key-html="item-25"><strong>Diseño y prototipado:</strong> ordenar las pantallas, la navegación y los flujos principales antes de construir.</li>
+    <li data-i18n-key-html="item-26"><strong>Implementación:</strong> desarrollar la interfaz, la lógica, el manejo de datos y las integraciones necesarias.</li>
+    <li data-i18n-key-html="item-27"><strong>Pruebas:</strong> verificar funcionamiento, rendimiento, seguridad y compatibilidad con los sistemas y equipos previstos.</li>
+    <li data-i18n-key-html="item-28"><strong>Empaquetado y distribución:</strong> preparar los instaladores y el mecanismo de actualización.</li>
+    <li data-i18n-key-html="item-29"><strong>Puesta en marcha:</strong> instalar el programa en su entorno real y acompañar a las personas que lo van a usar.</li>
+    <li data-i18n-key-html="item-30"><strong>Evaluación y mantenimiento:</strong> corregir, ajustar y hacer evolucionar el programa con el tiempo.</li>
+  </ul>
+  <p data-i18n-key="parrafo-13">En proyectos chicos varias etapas se resuelven de forma casi simultánea; en otros conviene detenerse en cada una. Cualquiera de ellas puede revelar información que obligue a revisar una decisión anterior. La distribución y la actualización merecen atención temprana, llevar un programa a Windows, macOS y Linux significa, entre otras cosas, preparar un instalador para cada sistema, firmar el software para que el equipo confíe en él y definir una forma de actualización que la gente pueda aceptar.</p>
+
+  <h2 data-i18n-key="subtitulo-06">Alternativas y consideraciones</h2>
+  <p data-i18n-key="parrafo-14">Desarrollar a medida no es la única forma de resolver una necesidad, ni siempre es la más conveniente. Antes de definir una implementación conviene evaluar otras posibilidades:</p>
+  <ul>
+    <li data-i18n-key="item-31">Una aplicación web o una aplicación web progresiva (PWA), cuando el requisito no necesita acceso directo al equipo.</li>
+    <li data-i18n-key="item-32">Una aplicación móvil, cuando el uso ocurre fuera del puesto de trabajo.</li>
+    <li data-i18n-key="item-33">Adaptar o mejorar una herramienta que ya se usa, en lugar de desarrollar una nueva.</li>
+    <li data-i18n-key="item-34">Configurar o parametrizar un sistema existente.</li>
+    <li data-i18n-key="item-35">Integrar sistemas para evitar cargar la misma información en varios lugares.</li>
+    <li data-i18n-key="item-36">Modificar un proceso para que no dependa de un programa nuevo.</li>
+    <li data-i18n-key="item-37">Combinar alternativas, por ejemplo una aplicación de escritorio para el trabajo pesado y una web para el acceso remoto.</li>
+    <li data-i18n-key="item-38">Determinar que hoy no conviene intervenir técnicamente.</li>
+  </ul>
+  <p data-i18n-key="parrafo-15">El desarrollo a medida suele tener sentido cuando la necesidad no encaja en una solución existente, cuando hay que comunicarse con hardware o con datos propios, cuando se necesita control sobre el producto y su evolución, o cuando se busca no encarecer el mantenimiento futuro. Cada alternativa tiene costos y límites —económicos, de tiempo, de dependencia de un proveedor, de flexibilidad—. La elección depende de la necesidad, no de una preferencia técnica. Si para un caso concreto otra opción conviene más, lo decimos.</p>
+  <p data-i18n-key="parrafo-16">El trabajo que vive en el navegador o en internet se trata por separado en el servicio de Desarrollo Web. La conexión con otros sistemas y el traslado de datos entre plataformas pueden abordarse desde Integración de Sistemas y Migración de Datos.</p>
+
+  <h2 data-i18n-key="subtitulo-07">Participación necesaria</h2>
+  <p data-i18n-key="parrafo-17">Una aplicación de escritorio no se construye solo con conocimiento técnico. Quienes conocen la actividad o el proceso saben qué información importa, quién la usa, qué debe poder hacer el programa y qué reglas y excepciones existen. Esa información no se deduce desde afuera.</p>
+  <p data-i18n-key="parrafo-18">Para trabajar suele hacer falta:</p>
+  <ul>
+    <li data-i18n-key="item-39">Claridad sobre qué debe hacer el programa y en qué tipo de equipos va a ejecutarse.</li>
+    <li data-i18n-key="item-40">Conocimiento de los procesos, las reglas y las excepciones reales.</li>
+    <li data-i18n-key="item-41">Información sobre el hardware o los sistemas con los que haya que integrarse.</li>
+    <li data-i18n-key="item-42">Acceso a equipos y entornos representativos, para poder probar en condiciones parecidas a las reales.</li>
+    <li data-i18n-key="item-43">Personas que puedan validar el resultado con criterio de uso.</li>
+  </ul>
+  <p data-i18n-key="parrafo-19">El trabajo se hace en conjunto, comprender la situación, analizar alternativas, definir el alcance, diseñar, construir, probar y ajustar lo que haga falta. Nuestro aporte es el análisis, el criterio técnico, el diseño de la solución y la implementación; el contexto lo aportan quienes conocen la actividad.</p>
+
+  <h2 data-i18n-key="subtitulo-08">Alcance y límites</h2>
+  <p data-i18n-key="parrafo-20">No prometemos resultados que dependan de factores que no controlamos. En una aplicación de escritorio, el alcance y el resultado dependen también de:</p>
+  <ul>
+    <li data-i18n-key="item-44">Los sistemas y las versiones que deba soportar.</li>
+    <li data-i18n-key="item-45">El tipo de hardware con el que tenga que comunicarse, que puede exigir investigación, casos límite y equipos de prueba.</li>
+    <li data-i18n-key="item-46">La forma de distribución y de actualización elegida.</li>
+    <li data-i18n-key="item-47">El estado y la documentación de lo que ya exista.</li>
+    <li data-i18n-key="item-48">Los requisitos de seguridad y los procesos de firma de código de cada plataforma.</li>
+    <li data-i18n-key="item-49">El mantenimiento a lo largo de los años, porque el software instalado sobrevive a varias versiones del sistema.</li>
+  </ul>
+  <p data-i18n-key="parrafo-21">Conviene distinguir lo que podemos comprometer de lo que depende del contexto. Podemos comprometer el análisis, el diseño, la implementación, las pruebas, el empaquetado, la documentación y la puesta en marcha. No conviene prometer de antemano que el programa va a funcionar en cualquier equipo sin haberlo probado, ni dar un plazo o un costo sin conocer algunas respuestas, en cuántos sistemas debe ejecutarse, qué tan complejas son las pantallas, con qué hardware tiene que comunicarse, cómo va a distribuirse y actualizarse, y cuántos años debería seguir funcionando. Cualquier cifra dada antes de conocer esas respuestas queda atada a un supuesto que puede no cumplirse.</p>
+
+
+
+  <hr style="margin-top: 7em; margin-bottom: 3em;">
+
+  <div class="pocas-palabras" id="en-pocas-palabras">
+    <h2 style="display: flex; align-items: center; margin: 0 0 1.6rem;">
+      <img src="res/content/en-pocas-palabras.svg" alt="" style="margin-right: 11px; margin-bottom: 0; border-radius: 0;">
+      <span data-i18n-key="pocas-palabras-subtitulo">En pocas palabras</span>
+    </h2>
+    <p data-i18n-key="pocas-palabras-1">Una aplicación de escritorio es un programa que se instala y se ejecuta en el propio equipo, sobre Windows, macOS o Linux, sin depender de un navegador ni de una conexión permanente. Permite trabajar con archivos locales, con dispositivos conectados a la máquina y con toda la potencia del puesto de trabajo, incluso sin internet.</p>
+    <p data-i18n-key="pocas-palabras-2">Aborda situaciones que una web o una aplicación móvil resuelven con dificultad, funcionamiento sin conexión, procesamiento pesado, comunicación con hardware o distribución controlada en muchos puestos. Podemos analizar el caso, definir si conviene una aplicación de escritorio y con qué enfoque, desarrollarla, preparar su instalación y actualización, y dejar el trabajo documentado.</p>
+  </div>
+
+  <hr style="margin: 3em 0;">
+
+  <button type="button" class="contacto" data-menu-item="contacto">
+    <img src="res/content/contacto.svg" alt="">
+    <span data-i18n-key="contacto">Si necesitás desarrollar una aplicación de escritorio, modernizar una existente, o si todavía no tenés claro si conviene una aplicación de escritorio u otra alternativa, podemos analizar el caso y evaluar qué opciones tienen sentido. No hace falta llegar con todo definido, lo vemos juntos.</span>
+  </button>
+
+  <hr style="margin: 3em 0;">
+
+  <div class="preguntas-frecuentes" id="preguntas-frecuentes">
+    <h2 style="display: flex; align-items: center; margin: 0 0 1.6rem;">
+      <img src="res/content/preguntas-frecuentes.svg" alt="" style="margin-right: 11px; margin-bottom: 0; border-radius: 0;">
+      <span data-i18n-key="preguntas-frecuentes-subtitulo">Preguntas frecuentes</span>
+    </h2>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-01" style="cursor: pointer; font-weight: bold;">¿Cuál es la diferencia entre una aplicación de escritorio y una aplicación web?</summary>
+      <p data-i18n-key="preguntas-frecuentes-02" style="margin-top: 0.5em;">Una aplicación web se aloja en un servidor y se usa a través del navegador; depende de la conexión y trabaja dentro de las restricciones del navegador. Una aplicación de escritorio se instala en el equipo y se ejecuta sobre el sistema operativo, con acceso a los archivos, a los dispositivos conectados y a los recursos de la máquina, y puede funcionar sin conexión. La diferencia práctica es de acceso y capacidad, la web llega desde cualquier lado, el escritorio puede hacer cosas que la web, por diseño, no puede.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-03" style="cursor: pointer; font-weight: bold;">¿Conviene una aplicación nativa o una multiplataforma?</summary>
+      <p data-i18n-key="preguntas-frecuentes-04" style="margin-top: 0.5em;">Depende del caso. Lo nativo aprovecha mejor cada sistema, pero implica una versión por plataforma, con su propio desarrollo, sus pruebas y sus instaladores. Lo multiplataforma parte de una sola base de código y cuesta menos de crear y mantener, a cambio de algo de rendimiento o de alguna función puntual. La decisión se toma según cuántos sistemas hay que cubrir, qué tan exigente es la interacción con cada uno y quién va a mantener el programa.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-05" style="cursor: pointer; font-weight: bold;">¿Una aplicación de escritorio puede funcionar sin internet?</summary>
+      <p data-i18n-key="preguntas-frecuentes-06" style="margin-top: 0.5em;">Sí, es una de sus ventajas. Al ejecutarse en el equipo y guardar los datos localmente, el programa puede seguir funcionando aunque la conexión falle. Cuando además necesita datos remotos, se puede combinar, trabajar con lo local y sincronizar con el servidor cuando hay conexión, algo que conviene diseñar desde el principio.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-07" style="cursor: pointer; font-weight: bold;">¿Se puede modernizar o reutilizar una aplicación que ya existe?</summary>
+      <p data-i18n-key="preguntas-frecuentes-08" style="margin-top: 0.5em;">En muchos casos sí. Según el estado del programa, puede convenir actualizarlo, reemplazar una tecnología que quedó obsoleta, sumar funciones o migrarlo a un enfoque multiplataforma. Cuando el proyecto lo permite, reutilizar la lógica que funciona reduce el trabajo y el riesgo. La viabilidad se evalúa caso por caso, a partir del código y de las dependencias existentes.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-09" style="cursor: pointer; font-weight: bold;">¿Qué determina el esfuerzo y el plazo de un proyecto?</summary>
+      <p data-i18n-key="preguntas-frecuentes-10" style="margin-top: 0.5em;">Principalmente cinco cosas, en cuántos sistemas debe ejecutarse, qué tan complejas son las pantallas, con qué hardware tiene que comunicarse, cómo va a distribuirse y actualizarse, y cuántos años debería seguir funcionando. Dos de ellas no tienen que ver con construir el producto en sí —la distribución y el mantenimiento— y suelen subestimarse. Por eso preferimos estimar a partir del relevamiento y no dar un número sin entender el caso.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-11" style="cursor: pointer; font-weight: bold;">¿Cómo se distribuye y se actualiza el programa?</summary>
+      <p data-i18n-key="preguntas-frecuentes-12" style="margin-top: 0.5em;">Depende de cada plataforma, los instaladores, los formatos y los procesos de firma son distintos en Windows, macOS y Linux. A eso se suma el mecanismo de actualización, que debe ser discreto y confiable, porque nadie persigue las descargas. La distribución puede hacerse en forma directa, por canales internos de la organización o, cuando corresponde, a través de las tiendas de aplicaciones. Es una parte del trabajo que conviene definir desde el inicio.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-13" style="cursor: pointer; font-weight: bold;">¿Qué pasa con el mantenimiento después de la entrega?</summary>
+      <p data-i18n-key="preguntas-frecuentes-14" style="margin-top: 0.5em;">El lanzamiento no es el final. Con el tiempo aparecen correcciones, nuevas versiones del sistema, cambios en los controladores y funciones que se retiran. Un programa instalado suele sobrevivir a varias versiones del sistema operativo, así que conviene prever desde el principio cómo se va a mantener y quién lo hará. Podemos dejar el trabajo documentado y preparado para su mantenimiento, o encargarnos de sostenerlo.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-15" style="cursor: pointer; font-weight: bold;">¿Qué información necesitan para analizar un caso?</summary>
+      <p data-i18n-key="preguntas-frecuentes-16" style="margin-top: 0.5em;">Una descripción de qué debe hacer el programa y quiénes lo van a usar, en qué sistemas y equipos debe ejecutarse, con qué hardware o sistemas habría que integrarse, si ya existe algo y en qué estado, y qué se espera mejorar. Con eso podemos plantear un primer análisis y, si hace falta, profundizar.</p>
+    </details>
+  </div>
+
+</article>

@@ -1,0 +1,45 @@
+{
+  "img-titulo": "res/content/contacto-titulo_en.png",
+  
+  "parrafo-01": "Every project, need, or problem has its own context. If you have something in mind, need to resolve a situation, or want to explore a possibility, you can tell us what it’s about. You don’t need to have a solution figured out or understand the technical details. The important thing is that we understand what you need, and once we’ve defined it together, we can evaluate how to address it.",
+  "parrafo-02": "You can contact us using the form below. Once we receive your message, we will review it and reply to the email address you provide. ",
+  "correo-alternativo": "You can also write to us at ",
+  
+  "form-motivo": "Select the option that best describes the reason for your inquiry. *",
+  
+  "form-motivo-opcion-1": "Software development",
+  "form-motivo-opcion-2": "Consulting and advice",
+  "form-motivo-opcion-3": "Technical problem or a situation to solve",
+  "form-motivo-opcion-4": "Systems integration and automation",
+  "form-motivo-opcion-5": "Own project or collaboration proposal",
+  "form-motivo-opcion-6": "Other reason",
+
+  "form-nombre": "Name *",
+
+  "form-organizacion": "Organization / Company",
+
+  "form-correo": "Email address *",
+
+  "form-mensaje": "Tell us what it's about *",
+
+  "boton-enviar": "Send message",
+
+  "enviando": "Sending…",
+  "error-envio": "The message could not be sent. Please try again.",
+  
+  "error-motivo": "Please select a contact reason.",
+  "error-nombre": "Please enter your name.",
+  "error-correo": "Please enter your email address.",
+  "error-correo-formato": "Please enter a valid email address.",
+  "error-mensaje": "Please tell us what it's about.",
+
+  "confirmacion-titulo": "Message received!",
+  "confirmacion-mensaje-1": "Thank you for reaching out to { ferol.dev }.",
+  "confirmacion-mensaje-2": "Your message arrived correctly. We'll review it and reply to the email address you provided.",
+  "confirmacion-mensaje-3": "If you don't see our reply within a few days, check your spam folder.",
+  "enviar-otro": "Send another message",
+
+  "campos-obligatorios": "* Required fields.",
+  "nota-politica-privacidad": "By sending this message, you authorize the processing of the information provided to handle and respond to your inquiry, in accordance with our ",
+  "enlace-privacidad": "Privacy policy"
+}

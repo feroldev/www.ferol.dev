@@ -1,0 +1,15 @@
+{
+  "img-titulo": "res/content/acerca/presentacion-titulo.png",
+
+  "subtitulo-01": "What is { ferol.dev }?",
+  "parrafo-01": "It is a professional space dedicated to software development, systems integration, and the creation of technological solutions. It brings together capabilities, projects, its own products, and work experiences related to those areas.",
+  "parrafo-02": "The project is currently driven by Fernando R. Olmedo, a software developer with a professional career that includes independent development and experience as an employee. Throughout that journey, he participated in different stages of system development: requirements gathering, analysis, design, implementation, support, and evolutionary maintenance.",
+  "parrafo-03": "This experience covers management systems for small and medium-sized businesses, including accounting, financial, and insurance production systems. It also includes the development of backend services and REST APIs, the integration and evolution of existing systems, and work with desktop and mobile applications.",
+  "parrafo-04": "Currently, the technical focus is on the Java ecosystem and on the development of in-house projects, including a modular RAD framework and backend services.",
+
+  "subtitulo-02": "A way of understanding the work",
+  "parrafo-05": "I am interested in creating functional solutions that respond to concrete needs. For that, I consider it important to combine technical judgment with an understanding of the context, collaboration with the people involved, and a realistic assessment of the possibilities and limitations.",
+  "parrafo-06": "Technology makes sense when it serves a purpose. That is why the starting point should not necessarily be a tool or an application, but rather the need to be addressed and the conditions under which the solution must work.",
+  "parrafo-07": "I value collaborative work, clear communication, and professional relationships built on respect and responsibility. My experience has also taught me that a solution must take into account how people work and what the organization needs, in addition to its technical requirements.",
+  "parrafo-08": "{ ferol.dev } is the space where I bring together this way of working, the capabilities I can offer, and the projects I develop or participate in."
+}

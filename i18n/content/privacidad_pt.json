@@ -1,0 +1,26 @@
+{
+  "img-titulo": "res/content/inicio-titulo.png",
+
+  "titulo": "Política de privacidade",
+
+  "parrafo-01": "No { ferol.dev }, respeitamos a privacidade de quem se comunica conosco. Esta página explica brevemente quais informações recebemos e como as utilizamos.",
+
+  "subtitulo-01": "Informações fornecidas",
+  "parrafo-02": "O formulário de contato solicita um endereço de e-mail e permite fornecer, de forma opcional, um nome, uma organização e o motivo da consulta. A mensagem tem conteúdo livre, então cada pessoa decide quais informações incluir.",
+  "parrafo-03": "Não é necessário fornecer um nome real nem dados adicionais para fazer uma consulta inicial.",
+
+  "subtitulo-02": "Uso das informações",
+  "parrafo-04": "As informações recebidas são utilizadas exclusivamente para gerenciar e responder às consultas, e para manter a comunicação relacionada a elas. Não são utilizadas para enviar publicidade nem comunicações promocionais.",
+
+  "subtitulo-03": "Conservação e exclusão",
+  "parrafo-05": "As mensagens são conservadas enquanto forem necessárias para atender à consulta ou manter uma comunicação relacionada. Quando deixam de ser necessárias, são excluídas dos nossos registros, sem prejuízo das cópias ou registros que os serviços tecnológicos utilizados para gerenciar as mensagens possam conservar temporariamente.",
+
+  "subtitulo-04": "Consultas e solicitações",
+  "parrafo-06": "Você pode solicitar informações sobre os dados fornecidos ou pedir a sua exclusão escrevendo para:",
+  "item-01": "<strong>Privacidade: </strong><a href=\"mailto:admin@ferol.dev\">admin@ferol.dev</a>",
+  "item-02": "<strong>Contato geral: </strong><a href=\"mailto:info@ferol.dev\">info@ferol.dev</a>",
+
+  "parrafo-07": "<strong>Responsável: </strong>OLMEDO Fernando R. — { ferol.dev }",
+
+  "volverContacto": "Voltar para Contato"
+}

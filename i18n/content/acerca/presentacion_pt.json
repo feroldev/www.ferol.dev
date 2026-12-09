@@ -1,0 +1,15 @@
+{
+  "img-titulo": "res/content/acerca/presentacion-titulo.png",
+
+  "subtitulo-01": "O que é { ferol.dev }?",
+  "parrafo-01": "É um espaço profissional dedicado ao desenvolvimento de software, à integração de sistemas e à criação de soluções tecnológicas. Reúne capacidades, projetos, produtos próprios e experiências de trabalho vinculadas a esses âmbitos.",
+  "parrafo-02": "Atualmente, o projeto é impulsionado por Fernando R. Olmedo, desenvolvedor de software com uma trajetória profissional que inclui desenvolvimento independente e experiência com vínculo empregatício. Ao longo desse percurso, participou de diferentes etapas do desenvolvimento de sistemas: levantamento de requisitos, análise, projeto, implementação, suporte e manutenção evolutiva.",
+  "parrafo-03": "Essa experiência abrange sistemas de gestão para pequenas e médias empresas, incluindo sistemas contábeis, financeiros e de produção de seguros. Também compreende o desenvolvimento de serviços backend e APIs REST, a integração e evolução de sistemas existentes e o trabalho com aplicações de desktop e móveis.",
+  "parrafo-04": "Atualmente, o foco técnico está no ecossistema Java e no desenvolvimento de projetos próprios, entre eles um framework RAD modular e serviços backend.",
+
+  "subtitulo-02": "Uma forma de entender o trabalho",
+  "parrafo-05": "Me interessa criar soluções funcionais que respondam a necessidades concretas. Para isso, considero importante combinar o critério técnico com a compreensão do contexto, a colaboração com as pessoas envolvidas e uma avaliação realista das possibilidades e limitações.",
+  "parrafo-06": "A tecnologia faz sentido quando cumpre um propósito. Por isso, o ponto de partida não deveria ser necessariamente uma ferramenta ou uma aplicação, mas a necessidade que se busca atender e as condições em que a solução deve funcionar.",
+  "parrafo-07": "Valorizo o trabalho colaborativo, a comunicação clara e as relações profissionais construídas sobre o respeito e a responsabilidade. Minha experiência também me ensinou que uma solução deve considerar como as pessoas trabalham e o que a organização precisa, além de seus requisitos técnicos.",
+  "parrafo-08": "O { ferol.dev } é o espaço onde reúno esta maneira de trabalhar, as capacidades que posso oferecer e os projetos que desenvolvo ou nos quais participo."
+}

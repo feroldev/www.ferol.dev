@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+category: Devices
+tags: [confirm, verify, approve, validate, tick, correct, ok, authenticate, affirm, accredit]
+version: "2.10"
+unicode: "f8af"
+-->
+
+<svg
+   width="27"
+   height="30"
+   viewBox="0 0 27 30"
+   fill="none"
+   stroke="currentColor"
+   stroke-width="2"
+   stroke-linecap="round"
+   stroke-linejoin="round"
+   version="1.1"
+   id="svg4"
+   sodipodi:docname="servicios-desarrollo-app-movil.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showguides="true"
+     inkscape:zoom="22.627417"
+     inkscape:cx="15.578446"
+     inkscape:cy="15.711029"
+     inkscape:window-width="1680"
+     inkscape:window-height="981"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4" />
+  <g
+     id="icono"
+     inkscape:label="icono"
+     transform="matrix(0.98830242,0,0,0.98890754,0.24491292,0.16628392)"
+     style="stroke-width:2.02305">
+    <path
+       d="m 11.483551,21.810391 h 3.880961"
+       id="path3"
+       style="fill:none;fill-opacity:1;stroke:#2c2c2c;stroke-width:2.32651;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:label="path3" />
+    <path
+       id="path2"
+       style="fill:#2c2c2c;fill-rule:evenodd;stroke:none;stroke-width:2.02305"
+       d="M 14.711053,7.0559746 A 1.3202204,1.356391 0 0 1 13.390834,8.4123718 1.3202204,1.356391 0 0 1 12.070615,7.0559746 1.3202204,1.356391 0 0 1 13.390834,5.6995774 1.3202204,1.356391 0 0 1 14.711053,7.0559746 Z"
+       inkscape:label="path2" />
+    <path
+       id="path1"
+       d="m 13.946474,4.4640542 -0.0044,0.00457 H 8.8643441 a 2.257743,2.3387486 0 0 0 -2.257743,2.338751 V 23.178615 a 2.257743,2.3387486 0 0 0 0.019843,0.301478 2.257743,2.3387486 0 0 0 0,0.0046 2.257743,2.3387486 0 0 0 0.4475799,1.11456 2.257743,2.3387486 0 0 0 0,0.0023 2.257743,2.3387486 0 0 0 1.7903198,0.915812 h 3.9510542 l 0.0044,-0.0046 h 5.077717 a 2.257743,2.3387486 0 0 0 2.257746,-2.338702 V 6.8028028 A 2.257743,2.3387486 0 0 0 17.897518,4.4640542 Z"
+       style="fill:none;stroke:#2c2c2c;stroke-width:2.32651;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+</svg>

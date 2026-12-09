@@ -1,0 +1,48 @@
+{
+  "img-titulo": "res/content/inicio-titulo.png",
+
+  "subtitulo-01": "Welcome to { ferol.dev }",
+  "parrafo-01": "A professional space dedicated to the development of technological solutions focused on solving concrete needs.",
+  "parrafo-02": "Every organization, activity, or project has particular needs. The challenge is not only to develop an application or incorporate a technology, but to understand which concrete need must be solved, evaluate the available alternatives, and determine which solution can provide real value.",
+  "parrafo-03": "From the development of custom systems to the integration of technologies, our work is oriented toward turning concrete needs into functional, viable solutions adapted to their context.",
+
+  "subtitulo-02": "What can we address?",
+  "parrafo-04": "Needs can be very different: developing an application, expanding an existing system, connecting tools that work separately, automating tasks, integrating services, or transforming information to use it in another environment.",
+  "parrafo-05": "The areas of work of { ferol.dev } include:",
+  "item-01": "<strong>Software Development:</strong> applications and systems adapted to specific needs.",
+  "item-02": "<strong>Systems Integration:</strong> connection of applications, services, and information sources.",
+  "item-03": "<strong>Backend and APIs:</strong> services and features that enable applications to communicate and organize the logic of a system.",
+  "item-04": "<strong>IT Automation:</strong> reduction of repetitive tasks and improvement of processes through technological solutions.",
+  "item-05": "<strong>Data Migration:</strong> transformation and transfer of information between different systems or structures.",
+  "item-06": "<strong>IT Consulting:</strong> analysis of needs and evaluation of technical alternatives.",
+  "parrafo-06": "The scope of each job depends on the specific situation. Not every need requires developing something new, and not every solution needs the same technology.",
+
+  "subtitulo-03": "Experience that becomes solutions",
+  "parrafo-07": "The work at { ferol.dev } is built on experience in software development, functional analysis, and systems integration, along with knowledge of operational and management processes.",
+  "parrafo-08": "The track record includes the development of custom applications, the evolution of existing systems, backend services and REST APIs, and participation in data migration and transformation processes.",
+  "parrafo-09": "It also includes in-house projects such as accounting, financial, and insurance production systems, and others oriented toward building reusable tools and components, including a modular RAD framework under development.",
+  "parrafo-10": "This combination makes it possible to address problems considering both the technical aspects and the needs of the people and organizations that use the solutions.",
+
+  "subtitulo-04": "A solution begins with understanding the problem",
+  "parrafo-11": "An initial request does not always fully describe the need behind it. Sometimes it is necessary to develop a feature, integrate tools, adapt a process, or make better use of a system that already exists.",
+  "parrafo-12": "That is why the starting point is to understand the context, identify the constraints, and evaluate the alternatives before deciding how to intervene.",
+  "parrafo-13": "The goal is not to incorporate technology for its own sake, but to find a response suited to the problem, the available resources, and the results being sought.",
+
+  "subtitulo-05": "Ideas, tools, and projects in evolution",
+  "parrafo-14": "In addition to professional services, { ferol.dev } brings together its own products and projects at different stages of development.",
+  "parrafo-15": "The Incubator is the space dedicated to exploring ideas, giving them an initial structure, and evaluating their potential before committing resources to a broader implementation.",
+  "parrafo-16": "Some initiatives may become standalone tools; others may evolve until they are integrated into larger projects. Not all of them have to become finished products; exploring an idea can also serve to learn, validate a possibility, or discard an alternative in time.",
+
+  "subtitulo-06": "Do you have a need we can analyze?",
+  "parrafo-17": "If you need to develop a solution, integrate systems, improve a process, or evaluate a technological alternative, we can start by understanding the situation and determining which options make sense.",
+  "parrafo-18": "You do not need to come with a defined solution. A description of the problem, of what you need to achieve, and of the conditions that must be respected can be a good starting point.",
+
+
+
+  "servicios-boton": "Explore the Services..",
+  "acerca-capacidades-boton": "Learn about the Capabilities..",
+  "productos-boton": "Explore the Products..",
+  "incubadora-boton": "Explore the Projects..",
+  "acerca-metodo-boton": "Learn about our Method of work..",
+  "contacto-boton": "Contact { ferol.dev }.."
+}

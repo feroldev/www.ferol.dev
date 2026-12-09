@@ -1,0 +1,45 @@
+{
+  "img-titulo": "res/content/contacto-titulo_pt.png",
+  
+  "parrafo-01": "Cada projeto, necessidade ou problema tem seu próprio contexto. Se você tem algo em mente, precisa resolver uma situação ou quer explorar uma possibilidade, pode nos contar do que se trata. Não é preciso ter uma solução definida nem conhecer os aspectos técnicos. O importante é que possamos entender o que você precisa e, depois de definirmos isso juntos, avaliarmos como podemos abordá-lo.",
+  "parrafo-02": "Você pode entrar em contato conosco por meio do formulário abaixo. Assim que recebermos sua mensagem, vamos analisá-la e responderemos pelo e-mail que você nos indicar. ",
+  "correo-alternativo": "Você também pode escrever para ",
+  
+  "form-motivo": "Selecione a opção que melhor represente o motivo da sua consulta. *",
+
+  "form-motivo-opcion-1": "Desenvolvimento de software",
+  "form-motivo-opcion-2": "Consultoria e assessoria",
+  "form-motivo-opcion-3": "Problema técnico ou necessidade de resolver uma situação",
+  "form-motivo-opcion-4": "Integração de sistemas e automação",
+  "form-motivo-opcion-5": "Projeto próprio ou proposta de colaboração",
+  "form-motivo-opcion-6": "Outro motivo",
+
+  "form-nombre": "Nome *",
+
+  "form-organizacion": "Organização / Empresa",
+
+  "form-correo": "E-mail *",
+
+  "form-mensaje": "Conte-nos do que se trata *",
+
+  "boton-enviar": "Enviar mensagem",
+
+  "enviando": "Enviando…",
+  "error-envio": "Não foi possível enviar a mensagem. Tente novamente.",
+  
+  "error-motivo": "Selecione um motivo de contato.",
+  "error-nombre": "Digite seu nome.",
+  "error-correo": "Digite seu e-mail.",
+  "error-correo-formato": "Digite um e-mail válido.",
+  "error-mensaje": "Conte-nos do que se trata.",
+
+  "confirmacion-titulo": "Mensagem recebida!",
+  "confirmacion-mensaje-1": "Obrigado por entrar em contato com { ferol.dev }.",
+  "confirmacion-mensaje-2": "Sua mensagem chegou corretamente. Vamos revisá-la e responderemos no e-mail que você informou.",
+  "confirmacion-mensaje-3": "Se você não vir nossa resposta em alguns dias, verifique a pasta de spam.",
+  "enviar-otro": "Enviar outra mensagem",
+
+  "campos-obligatorios": "* Campos obrigatórios.",
+  "nota-politica-privacidad": "Ao enviar a mensagem, você autoriza o tratamento das informações fornecidas para gerenciar e responder à sua consulta, de acordo com nossa ",
+  "enlace-privacidad": "Política de privacidade"
+}

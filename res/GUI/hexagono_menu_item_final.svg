@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="27"
+   height="30"
+   viewBox="0 0 27 30"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="hexagono_menu_item_final.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="16.830452"
+     inkscape:cx="17.319796"
+     inkscape:cy="18.32987"
+     inkscape:window-width="1680"
+     inkscape:window-height="981"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1" />
+  <path
+     style="display:inline;fill:#ffffff;fill-opacity:1;stroke-width:0.264583"
+     d="m 13.5,29.999999 c -0.521567,0 -1.012982,-0.116676 -1.383572,-0.328394 L 1.3833594,23.523955 C 0.60774569,23.079731 0,22.036206 0,21.148392 V 8.8526667 C 0,7.9644292 0.60774569,6.920906 1.3833594,6.4766816 L 12.115998,0.32903163 C 12.487232,0.11688978 12.97886,0 13.5,0 c 0.521139,0 1.012338,0.11688978 1.383361,0.32860697 L 25.616641,6.4766816 C 26.392253,6.9204807 27,7.9642189 27,8.8526667 V 21.148605 c 0,0.888449 -0.607747,1.931973 -1.383574,2.375561 L 14.883572,29.671817 C 14.512982,29.883323 14.021567,29.999999 13.5,29.999999 Z"
+     id="boton"
+     inkscape:label="boton" />
+</svg>

@@ -1,0 +1,196 @@
+<article class="contenido" data-i18n-img-titulo="img-titulo">
+
+  <p data-i18n-key="parrafo-01">La mayoría de las organizaciones termina trabajando con varios sistemas que no fueron pensados para comunicarse entre sí, facturación, stock, ventas, atención al cliente, o una planilla que alguien mantiene por fuera. Cada uno resuelve una parte del trabajo, pero la información queda repartida y muchas veces hay que volver a cargarla a mano en otro lugar para que el resto del circuito funcione.</p>
+  <p data-i18n-key="parrafo-02">La integración de sistemas consiste en conectar esos sistemas, aplicaciones y fuentes de datos para que la información circule entre ellos. El objetivo no es la conexión en sí, sino lo que habilita, dejar de repetir tareas, reducir errores de carga, disponer de información actualizada y tomar decisiones sobre datos que reflejen lo que realmente está ocurriendo.</p>
+  <span style="white-space: nowrap; display: inline-block;">
+    <button type="button" class="boton-seccion" data-scroll-to="en-pocas-palabras" data-i18n-key="pocas-palabras-subtitulo" data-i18n-atributo="aria-label title" aria-label="En pocas palabras" title="En pocas palabras">
+      <img src="res/content/en-pocas-palabras-boton.svg" alt="">
+    </button>
+    <button type="button" class="boton-seccion" data-scroll-to="preguntas-frecuentes" data-i18n-key="preguntas-frecuentes-subtitulo" data-i18n-atributo="aria-label title" aria-label="Preguntas frecuentes" title="Preguntas frecuentes">
+      <img src="res/content/preguntas-frecuentes-boton.svg" alt="">
+    </button>
+  </span>
+
+  <h2 data-i18n-key="subtitulo-01">Cuándo suele aparecer esta necesidad</h2>
+  <p data-i18n-key="parrafo-03">Algunas situaciones que suelen indicar que conviene revisar la integración:</p>
+  <ul>
+    <li data-i18n-key="item-01">La misma información se carga más de una vez en sistemas distintos.</li>
+    <li data-i18n-key="item-02">Los datos de un sistema no coinciden con los de otro, clientes duplicados, stock desactualizado, saldos que no cierran.</li>
+    <li data-i18n-key="item-03">Parte del circuito depende de copiar y pegar entre aplicaciones, o de exportar e importar planillas.</li>
+    <li data-i18n-key="item-04">Cada área decide con la información que tiene a mano, porque no accede a la del resto.</li>
+    <li data-i18n-key="item-05">Un cambio en un sistema obliga a repetir el mismo cambio en otro.</li>
+    <li data-i18n-key="item-06">Se necesita responder rápido y el proceso depende de reunir datos de forma manual.</li>
+  </ul>
+  <p data-i18n-key="parrafo-04">Que existan estas señales no implica que la solución sea siempre "integrar". Es el punto de partida para analizar qué está ocurriendo y qué conviene hacer.</p>
+
+  <h2 data-i18n-key="subtitulo-02">Qué podemos hacer</h2>
+  <p data-i18n-key="parrafo-05">A grandes rasgos, nuestro trabajo en este tipo de proyectos puede incluir:</p>
+  <ul>
+    <li data-i18n-key="item-07">Relevar los sistemas, las fuentes de datos y los flujos de información existentes.</li>
+    <li data-i18n-key="item-08">Determinar qué información necesita circular, en qué momento y con qué reglas.</li>
+    <li data-i18n-key="item-09">Analizar qué alternativas de integración tienen sentido para el caso y cuáles no.</li>
+    <li data-i18n-key="item-10">Conectar sistemas mediante distintos mecanismos, según lo que cada entorno permita.</li>
+    <li data-i18n-key="item-11">Automatizar transferencias que hoy se hacen a mano.</li>
+    <li data-i18n-key="item-12">Unificar o consolidar información dispersa para obtener una vista común.</li>
+    <li data-i18n-key="item-13">Adaptar y ordenar los datos para que resulten compatibles entre sistemas, formatos, tipos, identificadores, codificaciones.</li>
+    <li data-i18n-key="item-14">Trabajar sobre los sistemas existentes sin necesidad de reemplazarlos.</li>
+    <li data-i18n-key="item-15">Documentar lo construido, dejarlo monitoreado y prever su mantenimiento.</li>
+  </ul>
+  <p data-i18n-key="parrafo-06">La tecnología concreta —API, middleware, herramientas de integración de datos, plataformas en la nube— se elige en función del problema, de lo que ya existe en la organización y de los recursos disponibles. No partimos de una herramienta para ver qué problema resuelve, sino al revés.</p>
+
+  <h2 data-i18n-key="subtitulo-03">Qué se puede integrar</h2>
+  <p data-i18n-key="parrafo-07">Según el caso, una integración puede abarcar:</p>
+  <ul>
+    <li data-i18n-key-html="item-16"><strong>Datos:</strong> unificar información de varias fuentes en una vista común.</li>
+    <li data-i18n-key-html="item-17"><strong>Aplicaciones:</strong> conectar aplicaciones de software para automatizar los flujos de trabajo entre ellas.</li>
+    <li data-i18n-key-html="item-18"><strong>Sistemas heredados:</strong> vincular sistemas antiguos con otros más modernos, incluso entornos locales con soluciones en la nube.</li>
+    <li data-i18n-key-html="item-19"><strong>Servicios en la nube:</strong> conectar aplicaciones alojadas en la nube entre sí o con sistemas locales.</li>
+    <li data-i18n-key-html="item-20"><strong>Sistemas de terceros:</strong> intercambiar información con proveedores, socios o plataformas externas.</li>
+  </ul>
+
+  <h2 data-i18n-key="subtitulo-04">Formas de encarar una integración</h2>
+  <p data-i18n-key="parrafo-08">No existe un único método. Los más habituales, con sus ventajas y sus límites, son:</p>
+
+  <h3 style="display: flex; align-items: center;">
+    <img src="res/content/check.svg" alt="" style="margin-right: 7px; margin-bottom: 0; border-radius: 0;">
+    <span data-i18n-key="subtitulo-05">Punto a punto</span>
+  </h3>
+  <p data-i18n-key="parrafo-09">Conexión directa entre dos sistemas.</p>
+  <ul>
+    <li data-i18n-key-html="item-21"><strong>Cuándo suele tener sentido:</strong> pocos sistemas y un flujo simple entre dos extremos. Es una de las formas más rápidas de poner a intercambiar datos a dos aplicaciones.</li>
+    <li data-i18n-key-html="item-22"><strong>Límite principal:</strong> cada sistema nuevo obliga a sumar conexiones. Con muchos sistemas, la cantidad de integraciones crece rápido y cada una debe mantenerse por separado, lo que la vuelve poco práctica a escala.</li>
+  </ul>
+
+  <h3 style="display: flex; align-items: center;">
+    <img src="res/content/check.svg" alt="" style="margin-right: 7px; margin-bottom: 0; border-radius: 0;">
+    <span data-i18n-key="subtitulo-06">API</span>
+  </h3>
+  <p data-i18n-key="parrafo-10">Una interfaz que expone las funciones o los datos de un sistema de forma estandarizada para que otro los consuma.</p>
+  <ul>
+    <li data-i18n-key-html="item-23"><strong>Cuándo suele tener sentido:</strong> cuando el sistema ofrece una API y se busca una comunicación ordenada y controlada entre aplicaciones, incluso con tecnologías distintas.</li>
+    <li data-i18n-key-html="item-24"><strong>Límite principal:</strong> depende de que el sistema exponga y mantenga esa interfaz. Si no la tiene, hay que desarrollarla o buscar otra vía.</li>
+  </ul>
+
+  <h3 style="display: flex; align-items: center;">
+    <img src="res/content/check.svg" alt="" style="margin-right: 7px; margin-bottom: 0; border-radius: 0;">
+    <span data-i18n-key="subtitulo-07">Middleware o concentrador central</span>
+  </h3>
+  <p data-i18n-key="parrafo-11">Una capa intermedia que recibe, enruta y traduce los mensajes entre varios sistemas, de modo que no haya que conectar todos contra todos. Cuando esa capa es un bus de servicios se habla de ESB; cuando es una plataforma en la nube, de iPaaS.</p>
+  <ul>
+    <li data-i18n-key-html="item-25"><strong>Cuándo suele tener sentido:</strong> varios sistemas, necesidad de administración centralizada y de agregar o quitar componentes sin rehacer todo.</li>
+    <li data-i18n-key-html="item-26"><strong>Límite principal:</strong> mayor complejidad y costo inicial. La centralización también concentra el riesgo, si esa capa falla o se ve comprometida, afecta a toda la integración.</li>
+  </ul>
+
+  <h3 style="display: flex; align-items: center;">
+    <img src="res/content/check.svg" alt="" style="margin-right: 7px; margin-bottom: 0; border-radius: 0;">
+    <span data-i18n-key="subtitulo-08">Integración de datos (ETL)</span>
+  </h3>
+  <p data-i18n-key="parrafo-12">Extraer datos de varias fuentes, transformarlos a un formato común y cargarlos en un destino: una base, un repositorio, un panel de indicadores.</p>
+  <ul>
+    <li data-i18n-key-html="item-27"><strong>Cuándo suele tener sentido:</strong> cuando el objetivo principal es consolidar y unificar información dispersa, o alimentar un tablero de indicadores.</li>
+    <li data-i18n-key-html="item-28"><strong>Límite principal:</strong> requiere definir bien las transformaciones y las reglas. Si los datos de origen no son consistentes, el problema se traslada al destino.</li>
+  </ul>
+  <p style="margin: 1.7rem 0 0;" data-i18n-key="parrafo-13">La elección entre estos enfoques —o la combinación de varios— depende del número de sistemas, de su criticidad, de la información disponible sobre cada uno y de los cambios que se esperan a futuro. En general, una conexión simple entre dos sistemas no justifica la misma estructura que un escenario con muchos sistemas y cambios frecuentes.</p>
+  <span style="white-space: nowrap; display: inline-block;">
+    <button type="button" class="boton-seccion" data-scroll-to="en-pocas-palabras" data-i18n-key="pocas-palabras-subtitulo" data-i18n-atributo="aria-label title" aria-label="En pocas palabras" title="En pocas palabras">
+      <img src="res/content/en-pocas-palabras-boton.svg" alt="">
+    </button>
+    <button type="button" class="boton-seccion" data-scroll-to="preguntas-frecuentes" data-i18n-key="preguntas-frecuentes-subtitulo" data-i18n-atributo="aria-label title" aria-label="Preguntas frecuentes" title="Preguntas frecuentes">
+      <img src="res/content/preguntas-frecuentes-boton.svg" alt="">
+    </button>
+  </span>
+
+  <h2 data-i18n-key="subtitulo-09">Alternativas que no son integrar</h2>
+  <p data-i18n-key="parrafo-14">Antes de definir una implementación conviene considerar otras posibilidades:</p>
+  <ul>
+    <li data-i18n-key="item-29">Modificar un proceso para que no dependa de mover información entre sistemas.</li>
+    <li data-i18n-key="item-30">Usar mejor una herramienta que ya existe.</li>
+    <li data-i18n-key="item-31">Configurar o parametrizar lo que ya está instalado.</li>
+    <li data-i18n-key="item-32">Automatizar una tarea puntual sin una integración completa.</li>
+    <li data-i18n-key="item-33">Migrar datos y consolidar en un único sistema en lugar de conectar varios.</li>
+    <li data-i18n-key="item-34">Desarrollar un componente nuevo.</li>
+    <li data-i18n-key="item-35">Combinar alternativas.</li>
+    <li data-i18n-key="item-36">Recurrir a un especialista en un área específica.</li>
+    <li data-i18n-key="item-37">Determinar que hoy no conviene intervenir técnicamente.</li>
+  </ul>
+  <p data-i18n-key="parrafo-15">La integración es una alternativa entre otras, no la respuesta obligada a cualquier problema de información.</p>
+
+  <h2 data-i18n-key="subtitulo-10">Desafíos y puntos de atención</h2>
+  <ul>
+    <li data-i18n-key-html="item-38"><strong>Seguridad:</strong> Conectar sistemas amplía la superficie expuesta. Cuando la comunicación se centraliza, esa capa pasa a ser un punto sensible, si se ve comprometida, arrastra a todo lo que depende de ella. Autenticación, cifrado y control de accesos son parte del trabajo, no un agregado posterior.</li>
+    <li data-i18n-key-html="item-39"><strong>Compatibilidad entre lo antiguo y lo nuevo:</strong> Distintas plataformas manejan formatos, tipos de datos y codificaciones diferentes. Conectar sistemas heredados con otros modernos suele requerir adaptaciones específicas y mantenimiento continuo.</li>
+    <li data-i18n-key-html="item-40"><strong>Calidad de los datos:</strong> Si la información de origen es inconsistente, está duplicada o incompleta, arrastra ese problema al destino. A veces hay que ordenar los datos antes de integrar.</li>
+    <li data-i18n-key-html="item-41"><strong>Mantenimiento:</strong> Una integración no es un trabajo que termina el día de la puesta en marcha, hay que supervisarla y sostenerla en el tiempo.</li>
+    <li data-i18n-key-html="item-42"><strong>El factor humano:</strong> La solución la usan personas. Sin claridad sobre quién es responsable del proyecto, sin capacitación y sin adopción real, una integración técnicamente correcta puede no dar el resultado esperado.</li>
+    <li data-i18n-key-html="item-43"><strong>Sistemas de terceros:</strong> Muchas veces la integración depende de interfaces, tiempos y cambios que controla un proveedor externo.</li>
+  </ul>
+  <p data-i18n-key="parrafo-16">Anticipar estos puntos no es una advertencia para desalentar el proyecto, sino parte del análisis: conocerlos permite decidir mejor.</p>
+
+  <h2 data-i18n-key="subtitulo-11">Cómo podemos participar</h2>
+  <p data-i18n-key="parrafo-17">Un proyecto de integración se construye mejor junto con quienes conocen los procesos. El contexto, las reglas del negocio, las excepciones y lo que cada área necesita no se deducen solo de los sistemas, los aportan las personas que trabajan con ellos.</p>
+  <p data-i18n-key="parrafo-18">En general, podemos acompañar en:</p>
+  <ul>
+    <li data-i18n-key="item-44">el relevamiento y la comprensión de la situación;</li>
+    <li data-i18n-key="item-45">el análisis de las alternativas y su viabilidad;</li>
+    <li data-i18n-key="item-46">la definición del alcance;</li>
+    <li data-i18n-key="item-47">el diseño y la implementación de la solución;</li>
+    <li data-i18n-key="item-48">las pruebas, la validación y la puesta en marcha;</li>
+    <li data-i18n-key="item-49">la documentación y la transferencia del conocimiento al equipo.</li>
+  </ul>
+  <p data-i18n-key="parrafo-19">El alcance final depende también de factores que no controlamos por completo, la disponibilidad de interfaces y documentación de los sistemas, las restricciones de cada proveedor, el estado de los datos y los tiempos de las áreas involucradas. Por eso preferimos acordar el alcance a partir del análisis y no prometer de antemano un resultado concreto.</p>
+
+
+
+  <hr style="margin-top: 7em; margin-bottom: 3em;">
+
+  <div class="pocas-palabras" id="en-pocas-palabras">
+    <h2 style="display: flex; align-items: center; margin: 0 0 1.6rem;">
+      <img src="res/content/en-pocas-palabras.svg" alt="" style="margin-right: 11px; margin-bottom: 0; border-radius: 0;">
+      <span data-i18n-key="pocas-palabras-subtitulo">En pocas palabras</span>
+    </h2>
+    <p data-i18n-key="pocas-palabras-1">La integración de sistemas conecta aplicaciones y datos que hoy no se comunican, para que la información circule sin depender de volver a cargarla a mano.</p>
+    <p data-i18n-key="pocas-palabras-2">Aborda problemas como la doble carga de datos, la información desactualizada o inconsistente, las tareas manuales repetidas y la falta de una visión completa de lo que ocurre.</p>
+    <p data-i18n-key="pocas-palabras-3">Podemos relevar la situación, analizar qué alternativas conviene considerar y, si la integración es la respuesta adecuada, diseñarla, implementarla y dejarla documentada y en funcionamiento. También podemos concluir que, en un caso concreto, conviene otra solución.</p>
+  </div>
+
+  <hr style="margin: 3em 0;">
+
+  <button type="button" class="contacto" data-menu-item="contacto">
+    <img src="res/content/contacto.svg" alt="">
+    <span data-i18n-key="contacto">Si el problema que ves se parece al que describimos —información repartida, tareas manuales, datos que no coinciden— podemos analizar el caso y evaluar qué alternativas tienen sentido. También si estás considerando integrar sistemas y querés contrastar la idea antes de avanzar.</span>
+  </button>
+
+  <hr style="margin: 3em 0;">
+
+  <div class="preguntas-frecuentes" id="preguntas-frecuentes">
+    <h2 style="display: flex; align-items: center; margin: 0 0 1.6rem;">
+      <img src="res/content/preguntas-frecuentes.svg" alt="" style="margin-right: 11px; margin-bottom: 0; border-radius: 0;">
+      <span data-i18n-key="preguntas-frecuentes-subtitulo">Preguntas frecuentes</span>
+    </h2>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-01" style="cursor: pointer; font-weight: bold;">¿Hay que reemplazar los sistemas actuales para integrarlos?</summary>
+      <p data-i18n-key="preguntas-frecuentes-02" style="margin-top: 0.5em;">No necesariamente. Muchas integraciones se hacen sobre lo que ya existe. Reemplazar un sistema es una alternativa distinta, que puede tener sentido por otros motivos, pero no es un requisito de la integración.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-03" style="cursor: pointer; font-weight: bold;">¿Se puede conectar un sistema antiguo con uno moderno?</summary>
+      <p data-i18n-key="preguntas-frecuentes-04" style="margin-top: 0.5em;">Sí, aunque suele requerir más trabajo, adaptar formatos, manejar diferencias de codificación y resolver limitaciones del sistema más antiguo. La viabilidad depende de qué interfaces y documentación tenga disponible ese sistema.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-05" style="cursor: pointer; font-weight: bold;">¿Conviene una conexión directa o una plataforma central?</summary>
+      <p data-i18n-key="preguntas-frecuentes-06" style="margin-top: 0.5em;">Depende de cuántos sistemas haya y de cuánto vaya a cambiar el escenario. Con dos o tres conexiones simples, una solución punto a punto puede alcanzar; a medida que crecen la cantidad de sistemas y los cambios, suele convenir una capa central. No hay una respuesta única sin ver el caso.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-07" style="cursor: pointer; font-weight: bold;">¿La integración reemplaza la necesidad de ordenar los procesos y los datos?</summary>
+      <p data-i18n-key="preguntas-frecuentes-08" style="margin-top: 0.5em;">No. La integración puede automatizar el traslado de información, pero si los procesos o los datos de origen son inconsistentes, ese problema persiste. En muchos casos conviene resolverlo antes o durante el proyecto.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-09" style="cursor: pointer; font-weight: bold;">¿Qué pasa con la seguridad de la información?</summary>
+      <p data-i18n-key="preguntas-frecuentes-10" style="margin-top: 0.5em;">Es una parte central del trabajo. Se definen mecanismos según el caso —autenticación, cifrado, control de accesos— y se considera que la centralización puede concentrar el riesgo. No es un aspecto que se resuelva solo con la elección de la herramienta.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-11" style="cursor: pointer; font-weight: bold;">¿Qué información necesitan para analizar un caso?</summary>
+      <p data-i18n-key="preguntas-frecuentes-12" style="margin-top: 0.5em;">Una descripción de los sistemas involucrados, qué información debe compartirse entre ellos, quién la usa y cada cuánto, y qué se espera mejorar. Con eso podemos plantear un primer análisis y, si hace falta, profundizar.</p>
+    </details>
+  </div>
+
+</article>

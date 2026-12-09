@@ -1,0 +1,168 @@
+<article class="contenido" data-i18n-img-titulo="img-titulo">
+
+  <p data-i18n-key="parrafo-01">Muchas aplicaciones necesitan hablar con otras. Una aplicación móvil que muestra pedidos y saldos, un panel web que consume datos de un sistema de gestión, una tienda que consulta stock o confirma un pago, un servicio que recibe información de un proveedor. Cuando esa comunicación se resuelve de forma desordenada —cada integración a su manera, sin un contrato claro—, sostenerla en el tiempo se vuelve costoso y frágil.</p>
+  <p data-i18n-key="parrafo-02">Una API REST es una forma de exponer la funcionalidad o los datos de un sistema para que otras aplicaciones los consuman a través del protocolo HTTP. Define recursos identificables, operaciones previsibles sobre ellos y reglas comunes, de modo que cualquier cliente —un navegador, una aplicación, otro servidor— pueda interactuar con el sistema sin conocer sus detalles internos.</p>
+  <p data-i18n-key="parrafo-03">REST (Transferencia de Estado Representacional) es un estilo arquitectónico descrito por Roy Fielding en el año 2000. No es un protocolo ni una tecnología concreta, sino un conjunto de restricciones de diseño; una API que las respeta suele llamarse RESTful. Su adopción se apoya en algo simple, reutiliza el mismo HTTP, las mismas direcciones (URL/URI) y los mismos códigos de estado que ya usamos al navegar la web.</p>
+  <span style="white-space: nowrap; display: inline-block;">
+    <button type="button" class="boton-seccion" data-scroll-to="en-pocas-palabras" data-i18n-key="pocas-palabras-subtitulo" data-i18n-atributo="aria-label title" aria-label="En pocas palabras" title="En pocas palabras">
+      <img src="res/content/en-pocas-palabras-boton.svg" alt="">
+    </button>
+    <button type="button" class="boton-seccion" data-scroll-to="preguntas-frecuentes" data-i18n-key="preguntas-frecuentes-subtitulo" data-i18n-atributo="aria-label title" aria-label="Preguntas frecuentes" title="Preguntas frecuentes">
+      <img src="res/content/preguntas-frecuentes-boton.svg" alt="">
+    </button>
+  </span>
+
+  <h2 data-i18n-key="subtitulo-01">Cuándo suele aparecer esta necesidad</h2>
+  <p data-i18n-key="parrafo-04">Algunas situaciones en las que suele considerarse desarrollar o rediseñar una API:</p>
+  <ul>
+    <li data-i18n-key="item-01">Una aplicación web o móvil necesita datos o funciones que hoy viven en otro sistema.</li>
+    <li data-i18n-key="item-02">Varios canales —web, móvil, escritorio— deben acceder a la misma información.</li>
+    <li data-i18n-key="item-03">Hay que exponer datos o procesos a clientes, proveedores o plataformas de terceros.</li>
+    <li data-i18n-key="item-04">Un sistema existente no ofrece una interfaz ordenada y cada integración termina resolviéndose a medida.</li>
+    <li data-i18n-key="item-05">Ya existen servicios, pero son inconsistentes, difíciles de usar o de mantener.</li>
+    <li data-i18n-key="item-06">Se busca separar el frontend del backend para que cada parte evolucione por separado.</li>
+    <li data-i18n-key="item-07">Se está adoptando una arquitectura de microservicios o un entorno distribuido en la nube.</li>
+    <li data-i18n-key="item-08">Se quiere reemplazar una integración frágil por un contrato estable y documentado.</li>
+  </ul>
+  <p data-i18n-key="parrafo-05">Que existan estas señales no implica que la respuesta sea siempre desarrollar una API. Es el punto de partida para analizar qué conviene hacer.</p>
+
+  <h2 data-i18n-key="subtitulo-02">En qué consiste el estilo REST</h2>
+  <p data-i18n-key="parrafo-06">Las restricciones de REST buscan una comunicación ordenada, comprensible y escalable entre sistemas. En la práctica se traducen en varias ideas:</p>
+  <ul>
+    <li data-i18n-key-html="item-09"><strong>Recursos identificados por URI:</strong> cada entidad —un usuario, un pedido, un producto— tiene una dirección única y estable.</li>
+    <li data-i18n-key-html="item-10"><strong>Interfaz uniforme:</strong> las operaciones se realizan siempre de la misma forma. Los métodos HTTP expresan la acción sobre el recurso, `GET` consulta, `POST` crea, `PUT` reemplaza, `PATCH` modifica parcialmente y `DELETE` elimina.</li>
+    <li data-i18n-key-html="item-11"><strong>Sin estado:</strong> cada solicitud contiene toda la información necesaria para procesarla. El servidor no guarda la sesión del cliente entre solicitudes, lo que simplifica distribuir la carga y escalar.</li>
+    <li data-i18n-key-html="item-12"><strong>Separación cliente-servidor:</strong> el cliente se ocupa de la interfaz y la orquestación; el servidor, de los datos y la lógica. Cada uno evoluciona de forma independiente.</li>
+    <li data-i18n-key-html="item-13"><strong>Representaciones:</strong> el recurso se transfiere como una representación de su estado, habitualmente en JSON, aunque también puede usarse XML u otros formatos que viajen como texto sobre HTTP.</li>
+    <li data-i18n-key-html="item-14"><strong>Almacenamiento en caché:</strong> las respuestas pueden declararse almacenables, de modo que un cliente o un intermediario reutilice una respuesta para solicitudes equivalentes.</li>
+    <li data-i18n-key-html="item-15"><strong>Sistema por capas:</strong> pueden intervenir intermediarios —proxies, balanceadores, pasarelas— sin que el cliente necesite saberlo.</li>
+  </ul>
+  <p data-i18n-key="parrafo-07">Existe además una restricción opcional, el código bajo demanda, que permite al servidor enviar código ejecutable al cliente. En la práctica casi no se usa, porque las API web se consumen desde lenguajes y entornos muy diversos.</p>
+  <p data-i18n-key="parrafo-08">Estas ideas se relacionan directamente con el trabajo cotidiano sobre una API, separar responsabilidades, no depender del estado del servidor y mantener una interfaz predecible facilitan que el sistema se use, se pruebe y se mantenga.</p>
+
+  <h2 data-i18n-key="subtitulo-03">Qué podemos hacer</h2>
+  <p data-i18n-key="parrafo-09">A grandes rasgos, nuestro trabajo en este tipo de proyectos puede incluir:</p>
+  <ul>
+    <li data-i18n-key="item-16">Relevar qué información y funciones necesita exponer o consumir el sistema, y quién las usa.</li>
+    <li data-i18n-key="item-17">Modelar los recursos y definir URIs claras y coherentes.</li>
+    <li data-i18n-key="item-18">Diseñar el contrato de la API, operaciones, formatos de datos, códigos de estado y manejo de errores.</li>
+    <li data-i18n-key="item-19">Implementar los servicios, con su lógica de acceso a datos y sus validaciones.</li>
+    <li data-i18n-key="item-20">Definir el esquema de autenticación y autorización según el caso.</li>
+    <li data-i18n-key="item-21">Resolver paginación, filtrado, ordenamiento y versionado.</li>
+    <li data-i18n-key="item-22">Consumir API de terceros desde nuestras aplicaciones y exponer datos a quienes deban usarlos.</li>
+    <li data-i18n-key="item-23">Documentar la API para que otros desarrolladores puedan usarla.</li>
+    <li data-i18n-key="item-24">Escribir pruebas y automatizarlas.</li>
+    <li data-i18n-key="item-25">Integrar la API con el resto de los sistemas, desplegarla y dejarla preparada para su mantenimiento.</li>
+  </ul>
+  <span style="white-space: nowrap; display: inline-block;">
+    <button type="button" class="boton-seccion" data-scroll-to="en-pocas-palabras" data-i18n-key="pocas-palabras-subtitulo" data-i18n-atributo="aria-label title" aria-label="En pocas palabras" title="En pocas palabras">
+      <img src="res/content/en-pocas-palabras-boton.svg" alt="">
+    </button>
+    <button type="button" class="boton-seccion" data-scroll-to="preguntas-frecuentes" data-i18n-key="preguntas-frecuentes-subtitulo" data-i18n-atributo="aria-label title" aria-label="Preguntas frecuentes" title="Preguntas frecuentes">
+      <img src="res/content/preguntas-frecuentes-boton.svg" alt="">
+    </button>
+  </span>
+
+  <h2 data-i18n-key="subtitulo-04">Decisiones de diseño que condicionan el resultado</h2>
+  <p data-i18n-key="parrafo-10">Una API REST es flexible, y esa misma flexibilidad permite construir una interfaz coherente o una que se vuelva difícil de usar y de mantener. Algunas decisiones conviene tomarlas desde el principio:</p>
+  <ul>
+    <li data-i18n-key-html="item-26"><strong>Nombres y estructura de los recursos:</strong> Preferimos sustantivos en las rutas y convenciones consistentes en toda la API (por ejemplo, `/usuarios` y `/usuarios/{id}`), en lugar de mezclar estilos según el caso.</li>
+    <li data-i18n-key-html="item-27"><strong>Uso correcto de los métodos HTTP:</strong> Cada método debe usarse para lo que significa. `GET`, `PUT` y `DELETE` son idempotentes, repetir la misma llamada debe dejar el mismo resultado que hacerla una sola vez.</li>
+    <li data-i18n-key-html="item-28"><strong>Códigos de estado y errores:</strong> Los códigos estándar (200, 201, 400, 401, 403, 404, 500, entre otros) comunican el resultado de una solicitud sin ambigüedad, y suelen acompañarse de un mensaje en el cuerpo de la respuesta.</li>
+    <li data-i18n-key-html="item-29"><strong>Versionado:</strong> Toda API evoluciona. Definir una política de versiones desde el inicio —por ejemplo, incluyendo la versión en la ruta— evita romper a los clientes que ya la usan.</li>
+    <li data-i18n-key-html="item-30"><strong>Seguridad:</strong> Es parte del trabajo, no un agregado posterior, HTTPS para la transmisión, autenticación y autorización, control de accesos, validación de entradas y límites al tamaño de lo que se recibe. Según el caso pueden aplicarse tokens como JWT o marcos como OAuth para delegar accesos.</li>
+    <li data-i18n-key-html="item-31"><strong>Paginación y filtrado:</strong> Cuando el volumen de datos crece, ofrecer paginación y filtros consistentes mejora el rendimiento y evita transferir más información de la necesaria.</li>
+    <li data-i18n-key-html="item-32"><strong>Documentación:</strong> Describir los recursos, las operaciones, los parámetros y los métodos de autenticación permite que la API se use correctamente. Especificaciones como OpenAPI ayudan a mantener esa descripción ordenada.</li>
+    <li data-i18n-key-html="item-33"><strong>Pruebas y observabilidad:</strong> Probar cada operación, registrar lo que ocurre y poder diagnosticar un problema en producción son parte de dejar la API en condiciones de sostenerse.</li>
+  </ul>
+
+  <h2 data-i18n-key="subtitulo-05">Alternativas y consideraciones</h2>
+  <p data-i18n-key="parrafo-11">REST no es la única forma de exponer o consumir servicios, y no siempre es la más adecuada. Antes de definir una implementación conviene evaluar otras posibilidades.</p>
+  <p data-i18n-key="parrafo-12">Una necesidad de comunicación entre sistemas puede resolverse también con archivos compartidos, colas de mensajes o llamadas a procedimiento, según el contexto.</p>
+  <p data-i18n-key="parrafo-13">A veces el problema de fondo no es cómo comunicar sistemas, sino cómo se usa la información, puede convenir modificar un proceso, usar mejor una herramienta existente, integrar de otra manera o no intervenir técnicamente.</p>
+  <p data-i18n-key="parrafo-14">Dentro del propio REST conviene tener presentes sus límites habituales, una respuesta puede traer más datos de los necesarios o forzar varias solicitudes para reunir lo que se busca; y mantener varias versiones de una API en paralelo agrega trabajo. Reconocer estas tensiones forma parte del diseño.</p>
+  <p data-i18n-key="parrafo-15">La elección entre REST u otra alternativa no se decide por preferencia tecnológica, sino por el tipo de clientes, la naturaleza de los datos, la frecuencia con que cambian y las restricciones del entorno. Si para un caso concreto otra opción tiene más sentido, lo decimos.</p>
+
+  <h2 data-i18n-key="subtitulo-06">Participación necesaria</h2>
+  <p data-i18n-key="parrafo-16">Una API no se diseña solo con conocimiento técnico. Quienes conocen el negocio y la operación saben qué información importa, quién la usa, cada cuánto, qué reglas y excepciones existen y qué se espera que permita hacer el sistema. Esa información no se deduce desde afuera.</p>
+  <p data-i18n-key="parrafo-17">Para trabajar suele hacer falta:</p>
+  <ul>
+    <li data-i18n-key="item-34">Claridad sobre qué deben poder hacer los clientes de la API.</li>
+    <li data-i18n-key="item-35">Conocimiento del significado de los datos y de las reglas que los rigen.</li>
+    <li data-i18n-key="item-36">Información sobre los sistemas existentes y sus interfaces, si las tienen.</li>
+    <li data-i18n-key="item-37">Definiciones sobre seguridad, accesos y datos sensibles.</li>
+    <li data-i18n-key="item-38">Personas que puedan validar el resultado con criterio de negocio.</li>
+  </ul>
+  <p data-i18n-key="parrafo-18">El trabajo se hace en conjunto, comprender la situación, analizar alternativas, definir el alcance, diseñar, construir, probar y ajustar lo que haga falta. Nuestro aporte es el análisis, el criterio técnico, el diseño y la implementación; el contexto lo aportan quienes conocen la operación.</p>
+
+  <h2 data-i18n-key="subtitulo-07">Alcance y límites</h2>
+  <p data-i18n-key="parrafo-19">No prometemos resultados que dependan de factores que no controlamos. En un proyecto de API, el alcance y el resultado dependen también de:</p>
+  <ul>
+    <li data-i18n-key="item-39">La claridad y la estabilidad de los requisitos funcionales.</li>
+    <li data-i18n-key="item-40">El estado, la documentación y la calidad de los datos de los sistemas involucrados.</li>
+    <li data-i18n-key="item-41">La disponibilidad de interfaces y documentación de los sistemas de terceros.</li>
+    <li data-i18n-key="item-42">Las exigencias de seguridad y de cumplimiento aplicables.</li>
+    <li data-i18n-key="item-43">La evolución esperada de la API y la necesidad de sostener compatibilidad.</li>
+    <li data-i18n-key="item-44">El mantenimiento posterior, que no termina el día de la puesta en marcha.</li>
+  </ul>
+  <p data-i18n-key="parrafo-20">Por eso preferimos dimensionar el alcance a partir del análisis y no comprometer de antemano un resultado concreto. Lo que sí podemos comprometer es el trabajo, el relevamiento, el diseño, la implementación, las pruebas, la documentación y la puesta en marcha. Si el análisis muestra que otra alternativa conviene más, lo planteamos antes de avanzar.</p>
+
+
+
+  <hr style="margin-top: 7em; margin-bottom: 3em;">
+
+  <div class="pocas-palabras" id="en-pocas-palabras">
+    <h2 style="display: flex; align-items: center; margin: 0 0 1.6rem;">
+      <img src="res/content/en-pocas-palabras.svg" alt="" style="margin-right: 11px; margin-bottom: 0; border-radius: 0;">
+      <span data-i18n-key="pocas-palabras-subtitulo">En pocas palabras</span>
+    </h2>
+    <p data-i18n-key="pocas-palabras-1">Una API REST es una forma estandarizada de exponer datos o funciones de un sistema para que otras aplicaciones los usen a través de HTTP, mediante recursos identificables y operaciones previsibles.</p>
+    <p data-i18n-key="pocas-palabras-2">Aborda la necesidad de que aplicaciones, canales y terceros se comuniquen de forma ordenada, sin resolver cada integración a medida ni depender de detalles internos de cada sistema. Bien diseñada, permite separar frontend y backend, atender a varios clientes con un mismo contrato y evolucionar sin romper a quien ya la usa.</p>
+    <p data-i18n-key="pocas-palabras-3">Podemos relevar la necesidad, modelar los recursos, diseñar el contrato, implementar los servicios, definir la seguridad, documentar, probar y dejar la API en funcionamiento. También podemos concluir que, para un caso concreto, conviene otra alternativa, una integración distinta o no intervenir técnicamente.</p>
+  </div>
+
+  <hr style="margin: 3em 0;">
+
+  <button type="button" class="contacto" data-menu-item="contacto">
+    <img src="res/content/contacto.svg" alt="">
+    <span data-i18n-key="contacto">Si estás por exponer o consumir servicios y necesitás una interfaz ordenada —o si ya tenés una API y querés revisar su diseño, su seguridad o su documentación— podemos analizar el caso y evaluar qué alternativas tienen sentido. Si todavía no lo tenés definido, lo vemos juntos.</span>
+  </button>
+
+  <hr style="margin: 3em 0;">
+
+  <div class="preguntas-frecuentes" id="preguntas-frecuentes">
+    <h2 style="display: flex; align-items: center; margin: 0 0 1.6rem;">
+      <img src="res/content/preguntas-frecuentes.svg" alt="" style="margin-right: 11px; margin-bottom: 0; border-radius: 0;">
+      <span data-i18n-key="preguntas-frecuentes-subtitulo">Preguntas frecuentes</span>
+    </h2>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-01" style="cursor: pointer; font-weight: bold;">¿En qué se diferencia una API REST de una API RESTful?</summary>
+      <p data-i18n-key="preguntas-frecuentes-02" style="margin-top: 0.5em;">REST es el conjunto de principios arquitectónicos; decir que una API es RESTful significa que se implementó siguiendo esos principios de manera consistente. En el uso cotidiano los términos suelen usarse como sinónimos, pero una API puede usar HTTP y JSON sin respetar del todo las restricciones de REST, y en ese caso es REST solo parcialmente.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-03" style="cursor: pointer; font-weight: bold;">¿Conviene REST o GraphQL?</summary>
+      <p data-i18n-key="preguntas-frecuentes-04" style="margin-top: 0.5em;">Depende del caso. REST suele ser una buena opción cuando los recursos y las operaciones son relativamente estables y hay varios clientes con necesidades parecidas. GraphQL puede convenir cuando los clientes necesitan consultas muy variadas y quieren pedir exactamente los campos que usan. También influyen el almacenamiento en caché, la seguridad y las herramientas disponibles. No hay una respuesta única sin analizar el escenario.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-05" style="cursor: pointer; font-weight: bold;">¿Se puede exponer con una API un sistema que ya existe?</summary>
+      <p data-i18n-key="preguntas-frecuentes-06" style="margin-top: 0.5em;">En muchos casos sí, aunque el trabajo depende de qué interfaces ofrezca ese sistema. Si ya expone una API, se puede reutilizar; si no, puede desarrollarse una capa que exponga sus datos o funciones, siempre que la arquitectura y el acceso lo permitan. La viabilidad se evalúa caso por caso.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-07" style="cursor: pointer; font-weight: bold;">¿Cómo se protege una API?</summary>
+      <p data-i18n-key="preguntas-frecuentes-08" style="margin-top: 0.5em;">Con varias capas de medidas, transmisión cifrada con HTTPS, autenticación de los clientes, autorización según el rol o los permisos, validación de las entradas y límites al tamaño de lo que se recibe. Según el caso se aplican tokens como JWT o marcos como OAuth para delegar accesos. No se resuelve solo con la elección de una herramienta.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-09" style="cursor: pointer; font-weight: bold;">¿Qué pasa cuando la API necesita cambiar?</summary>
+      <p data-i18n-key="preguntas-frecuentes-10" style="margin-top: 0.5em;">Toda API evoluciona. Por eso se define una política de versiones desde el principio, de modo que los cambios puedan incorporarse sin romper a los clientes existentes. Comunicar los cambios y prever plazos para las versiones que se retiran también forma parte del trabajo.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-11" style="cursor: pointer; font-weight: bold;">¿Por qué documentar la API?</summary>
+      <p data-i18n-key="preguntas-frecuentes-12" style="margin-top: 0.5em;">Porque quienes la consumen necesitan saber qué recursos ofrece, cómo se autentican, qué parámetros admiten las operaciones y qué formato tienen las respuestas. Sin una descripción clara, cada integración se resuelve adivinando, y eso genera errores y dependencia de quienes la construyeron.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-13" style="cursor: pointer; font-weight: bold;">¿Qué información necesitan para analizar un caso?</summary>
+      <p data-i18n-key="preguntas-frecuentes-14" style="margin-top: 0.5em;">Una descripción de qué debe permitir hacer la API y quiénes la van a usar, qué sistemas intervienen y qué datos deben exponerse o consumirse, qué requisitos de seguridad hay y qué se espera mejorar. Con eso podemos plantear un primer análisis y, si hace falta, profundizar.</p>
+    </details>
+  </div>
+
+</article>

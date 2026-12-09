@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="30"
+   height="33"
+   viewBox="0 0 29.999999 33"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="servicios-desarrollo-app.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="21.447725"
+     inkscape:cx="14.75681"
+     inkscape:cy="16.668435"
+     inkscape:window-width="1680"
+     inkscape:window-height="981"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1"
+     showguides="true" />
+  <defs
+     id="defs1" />
+  <path
+     id="icono"
+     d="m 23.547991,6.5341347 h -5.293957 v 5.2939563 h 5.293957 z M 22.224502,7.8576239 V 10.504602 H 19.577523 V 7.8576239 Z m -0.661745,5.2939571 h -5.293959 v 5.293959 h 5.293959 z m -1.32349,1.323491 v 2.646978 h -2.646979 v -2.646978 z m -1.985233,5.293957 h -3.97047 v -3.970468 h -3.970468 v -3.97047 H 5.0191385 V 25.062987 H 18.254034 Z m -7.940938,-7.940938 h 5.293957 V 6.5341347 h -5.293957 z m 6.617447,9.264428 v 2.646979 H 14.283564 V 21.092519 Z M 14.283564,7.8576239 V 10.504602 H 11.636583 V 7.8576239 Z M 12.960076,17.12205 v 2.646979 h -2.64698 V 17.12205 Z m 0,3.970469 v 2.646979 h -2.64698 V 21.092519 Z M 8.9896068,13.151581 v 2.64698 H 6.3426273 v -2.64698 z m 0,3.970469 v 2.646979 H 6.3426273 V 17.12205 Z m 0,3.970469 v 2.646979 H 6.3426273 v -2.646979 z"
+     style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.999999"
+     inkscape:label="icono" />
+</svg>

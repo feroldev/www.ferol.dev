@@ -1,0 +1,200 @@
+<article class="contenido" data-i18n-img-titulo="img-titulo">
+
+  <p data-i18n-key="parrafo-01">El enfoque tradicional de diseño de aplicaciones concentra todo en una sola unidad, una única base de código, un único despliegue, una única base de datos. Mientras la aplicación es pequeña, esto simplifica las cosas. Cuando crece, aparecen los problemas, cada cambio obliga a reconstruir y desplegar todo; escalar significa escalar la aplicación completa, aunque solo una parte lo necesite; un fallo en un área puede arrastrar al resto; y varios equipos terminan atados al mismo ciclo de entrega, esperándose unos a otros. Ahí es donde suele aparecer la idea de dividir el sistema.</p>
+  <p data-i18n-key="parrafo-02">Ese es el terreno de los microservicios, una forma de organizar una aplicación como un conjunto de servicios pequeños e independientes, cada uno con una responsabilidad de negocio concreta, que se comunican entre sí mediante interfaces bien definidas. Cada servicio puede desarrollarse, desplegarse y escalarse por separado, y suele tener su propia lógica y sus propios datos.</p>
+  <p data-i18n-key="parrafo-03">Conviene entenderlos en contraste con la arquitectura monolítica. La diferencia no es que uno sea mejor que el otro, sino dónde ubican la complejidad. Un monolito la mantiene dentro del código; los microservicios la trasladan a la infraestructura, la red y el modelo de datos. Esa distinción es la que permite decidir con criterio, en lugar de adoptar el enfoque por moda.</p>
+  <span style="white-space: nowrap; display: inline-block;">
+    <button type="button" class="boton-seccion" data-scroll-to="en-pocas-palabras" data-i18n-key="pocas-palabras-subtitulo" data-i18n-atributo="aria-label title" aria-label="En pocas palabras" title="En pocas palabras">
+      <img src="res/content/en-pocas-palabras-boton.svg" alt="">
+    </button>
+    <button type="button" class="boton-seccion" data-scroll-to="preguntas-frecuentes" data-i18n-key="preguntas-frecuentes-subtitulo" data-i18n-atributo="aria-label title" aria-label="Preguntas frecuentes" title="Preguntas frecuentes">
+      <img src="res/content/preguntas-frecuentes-boton.svg" alt="">
+    </button>
+  </span>
+
+  <h2 data-i18n-key="subtitulo-01">Cuándo suele aparecer esta necesidad</h2>
+  <p data-i18n-key="parrafo-04">Los microservicios no responden al tamaño de una aplicación, sino al acoplamiento entre sus partes. Algunas señales de que el problema puede ser arquitectónico:</p>
+  <ul>
+    <li data-i18n-key="item-01">Distintas partes del sistema necesitan escalar de manera muy diferente. No es lo mismo atender un pico de transacciones en un proceso de pago que servir un panel de administración.</li>
+    <li data-i18n-key="item-02">Varios equipos quedan frenados por compartir un mismo ciclo de despliegue y necesitan avanzar a su propio ritmo.</li>
+    <li data-i18n-key="item-03">Hace falta actualizar o desplegar una parte sin detener ni volver a desplegar el resto.</li>
+    <li data-i18n-key="item-04">Un fallo en un área no debería afectar a todo el sistema, sobre todo en flujos críticos.</li>
+    <li data-i18n-key="item-05">Hay dominios con requisitos distintos de carga, tecnología o tolerancia a fallos que conviene separar.</li>
+    <li data-i18n-key="item-06">Se quiere modernizar un sistema heredado de forma gradual, sin reescribirlo de una sola vez.</li>
+  </ul>
+  <p data-i18n-key="parrafo-05">El error más común es tratar a los microservicios como una respuesta al tamaño, el sistema creció, el código se volvió difícil de manejar y entonces se lo divide. El tamaño, por sí solo, no es un problema arquitectónico; el acoplamiento sí. La pregunta útil no es si los microservicios son "mejores", sino si resuelven un problema concreto que el sistema ya tiene.</p>
+
+  <h2 data-i18n-key="subtitulo-02">Qué caracteriza a los microservicios</h2>
+  <ul>
+    <li data-i18n-key-html="item-07"><strong>Organización por capacidad de negocio:</strong> Cada servicio cubre una función específica y su límite —el contexto delimitado— se traza alrededor de esa función.</li>
+    <li data-i18n-key-html="item-08"><strong>Autonomía:</strong> Cada servicio se desarrolla, despliega y escala de forma independiente.</li>
+    <li data-i18n-key-html="item-09"><strong>Datos propios:</strong> Lo habitual es que cada servicio administre su propia base de datos, en lugar de compartir una única base para toda la aplicación.</li>
+    <li data-i18n-key-html="item-10"><strong>Comunicación por interfaces:</strong> Los servicios se comunican mediante contratos estables, API REST sobre HTTP, mensajería o flujos de eventos, según el caso.</li>
+    <li data-i18n-key-html="item-11"><strong>Aislamiento de fallos:</strong> Si un servicio falla, las demás partes pueden seguir funcionando mientras el fallo no se propague.</li>
+    <li data-i18n-key-html="item-12"><strong>Equipos y desarrollos en paralelo</strong> Distintos equipos pueden trabajar sobre servicios separados sin interferirse.</li>
+  </ul>
+  <p data-i18n-key="parrafo-06">"Micro" no es una medida exacta de cantidad de código. El criterio no es el tamaño de cada servicio, sino que sus límites sean claros y su operación autónoma.</p>
+
+  <h2 data-i18n-key="subtitulo-03">Qué puede aportar el enfoque</h2>
+  <ul>
+    <li data-i18n-key-html="item-13"><strong>Escalado preciso:</strong> se escala solo el componente que lo necesita, no toda la aplicación.</li>
+    <li data-i18n-key-html="item-14"><strong>Despliegues más frecuentes:</strong> cada servicio se actualiza por separado, sin coordinar una entrega completa.</li>
+    <li data-i18n-key-html="item-15"><strong>Mayor resiliencia:</strong> los fallos quedan acotados y pueden gestionarse de forma aislada.</li>
+    <li data-i18n-key-html="item-16"><strong>Flexibilidad tecnológica:</strong> cada servicio puede usar el lenguaje, el marco o la base de datos que mejor le sirva.</li>
+    <li data-i18n-key-html="item-17"><strong>Autonomía de los equipos:</strong> cada grupo puede decidir, iterar y entregar dentro de su ámbito.</li>
+    <li data-i18n-key-html="item-18"><strong>Aprovechamiento de la nube:</strong> el escalado por componente se combina bien con una infraestructura de pago por uso.</li>
+  </ul>
+  <p data-i18n-key="parrafo-07">Estos beneficios dependen del contexto. No son automáticos ni se obtienen solo por dividir la aplicación: requieren diseño, automatización y operación.</p>
+
+  <h2 data-i18n-key="subtitulo-04">El costo de adoptarlo</h2>
+  <p data-i18n-key="parrafo-08">Adoptar microservicios significa construir un sistema distribuido, y eso tiene un costo que conviene conocer de antemano:</p>
+  <ul>
+    <li data-i18n-key-html="item-19"><strong>Complejidad en la comunicación:</strong> Una llamada local se convierte en una llamada de red, con latencia, tiempos de espera, reintentos y posibilidad de fallo. Un solo proceso se convierte en un flujo distribuido.</li>
+    <li data-i18n-key-html="item-20"><strong>Consistencia de datos:</strong> Cuando cada servicio administra sus datos, las operaciones que abarcan varios servicios dejan de ser una transacción simple y requieren otros patrones: consistencia eventual o transacciones compensatorias.</li>
+    <li data-i18n-key-html="item-21"><strong>Observabilidad:</strong> Rastrear una solicitud que atraviesa decenas de servicios es complejo. Métricas, registros y trazas distribuidas dejan de ser un lujo y pasan a ser necesarios.</li>
+    <li data-i18n-key-html="item-22"><strong>Pruebas:</strong> Probar un sistema distribuido implica verificar dependencias, entornos y datos de varios servicios a la vez.</li>
+    <li data-i18n-key-html="item-23"><strong>Seguridad:</strong> La comunicación por red amplía la superficie que hay que proteger, autenticación entre servicios, cifrado y gestión de credenciales.</li>
+    <li data-i18n-key-html="item-24"><strong>Operación y despliegue:</strong> Muchos servicios, versiones y equipos requieren automatización, integración y entrega continuas. Sin eso, gestionarlos se vuelve inmanejable.</li>
+    <li data-i18n-key-html="item-25"><strong>Gobierno:</strong> La cantidad de servicios crece, y con ella la necesidad de acordar propiedad, contratos y documentación.</li>
+  </ul>
+  <p data-i18n-key="parrafo-09">La arquitectura de microservicios no elimina la complejidad, la reubica. Vale la pena ese intercambio cuando el problema que se resuelve es mayor que el que se está creando.</p>
+  <span style="white-space: nowrap; display: inline-block;">
+    <button type="button" class="boton-seccion" data-scroll-to="en-pocas-palabras" data-i18n-key="pocas-palabras-subtitulo" data-i18n-atributo="aria-label title" aria-label="En pocas palabras" title="En pocas palabras">
+      <img src="res/content/en-pocas-palabras-boton.svg" alt="">
+    </button>
+    <button type="button" class="boton-seccion" data-scroll-to="preguntas-frecuentes" data-i18n-key="preguntas-frecuentes-subtitulo" data-i18n-atributo="aria-label title" aria-label="Preguntas frecuentes" title="Preguntas frecuentes">
+      <img src="res/content/preguntas-frecuentes-boton.svg" alt="">
+    </button>
+  </span>
+
+  <h2 data-i18n-key="subtitulo-05">Qué podemos hacer</h2>
+  <p data-i18n-key="parrafo-10">A grandes rasgos, nuestro trabajo en este tipo de proyectos puede incluir:</p>
+  <ul>
+    <li data-i18n-key="item-26">Analizar la situación y evaluar si el enfoque tiene sentido para el caso, o si conviene otra alternativa.</li>
+    <li data-i18n-key="item-27">Relevar la operación con quienes la conocen para comprender el dominio y sus reglas.</li>
+    <li data-i18n-key="item-28">Definir los límites de los servicios a partir de capacidades de negocio.</li>
+    <li data-i18n-key="item-29">Diseñar la arquitectura, contratos, comunicación sincrónica y asíncrona, y estrategia de datos.</li>
+    <li data-i18n-key="item-30">Definir cómo se integran y se comunican los servicios entre sí y con los sistemas existentes.</li>
+    <li data-i18n-key="item-31">Implementar los servicios, sus interfaces y su lógica de acceso a datos.</li>
+    <li data-i18n-key="item-32">Empaquetar y desplegar los servicios de forma reproducible.</li>
+    <li data-i18n-key="item-33">Establecer observabilidad, métricas, registros y trazas.</li>
+    <li data-i18n-key="item-34">Incorporar pruebas y automatizarlas.</li>
+    <li data-i18n-key="item-35">Migrar un sistema existente de forma gradual, cuando el caso lo permite.</li>
+    <li data-i18n-key="item-36">Dejar el sistema documentado y preparado para su mantenimiento.</li>
+  </ul>
+
+  <h2 data-i18n-key="subtitulo-06">Cómo se sostiene en la práctica</h2>
+  <p data-i18n-key="parrafo-11">Más allá de las decisiones de diseño, una arquitectura de microservicios se apoya en un conjunto de piezas y prácticas. La tecnología concreta se elige según el caso; lo importante es el papel que cumple cada una:</p>
+  <ul>
+    <li data-i18n-key-html="item-37"><strong>Contratos de servicio:</strong> las interfaces —REST, mensajería o eventos— definen cómo se comunican los servicios y permiten que evolucionen sin romper a quienes las usan.</li>
+    <li data-i18n-key-html="item-38"><strong>Punto de entrada común:</strong> una puerta de enlace (API gateway) puede centralizar el acceso de los clientes y enrutar las solicitudes a los servicios correspondientes.</li>
+    <li data-i18n-key-html="item-39"><strong>Contenedores:</strong> empaquetar cada servicio con lo que necesita para ejecutarse da una unidad reproducible que funciona igual en distintos entornos.</li>
+    <li data-i18n-key-html="item-40"><strong>Orquestación:</strong> plataformas como Kubernetes automatizan el despliegue, el escalado y la recuperación de esos contenedores, y resuelven el descubrimiento de servicios.</li>
+    <li data-i18n-key-html="item-41"><strong>Mensajería y eventos:</strong> la comunicación asíncrona desacopla a los servicios y ayuda a que un cambio de estado se propague sin depender de llamadas directas.</li>
+    <li data-i18n-key-html="item-42"><strong>Observabilidad:</strong> registrar, medir y rastrear lo que ocurre en cada servicio es lo que permite diagnosticar problemas en un sistema distribuido.</li>
+    <li data-i18n-key-html="item-43"><strong>Automatización del ciclo de vida:</strong> integración y entrega continuas, monitoreo y despliegue automatizado forman parte de sostener el sistema, no son un agregado.</li>
+  </ul>
+
+  <h2 data-i18n-key="subtitulo-07">Alternativas y consideraciones</h2>
+  <p data-i18n-key="parrafo-12">Los microservicios no son la única forma de resolver un problema de acoplamiento, y no siempre son la adecuada. Antes de definirlos conviene evaluar otras posibilidades:</p>
+  <ul>
+    <li data-i18n-key-html="item-44"><strong>Monolito modular:</strong> Una sola unidad desplegable, con límites internos estrictos y módulos alineados con los dominios de negocio, aporta buena parte de la claridad organizativa sin los costos de la red. Cuando un módulo necesita separarse, un límite bien definido permite extraerlo sin reescribirlo.</li>
+    <li data-i18n-key-html="item-45"><strong>Enfoque híbrido:</strong> Es frecuente combinar microservicios con partes monolíticas, funciones sin servidor u otros patrones, según lo que mejor funcione para cada caso.</li>
+    <li data-i18n-key-html="item-46"><strong>Migración incremental:</strong> Un sistema existente no tiene que reescribirse de golpe, puede descomponerse de a poco, extrayendo servicios a medida que aparecen necesidades concretas.</li>
+    <li data-i18n-key-html="item-47"><strong>Otras intervenciones:</strong> A veces el problema de fondo no es la arquitectura, sino un proceso, un cuello de botella operativo o el uso de una herramienta existente. En esos casos puede convenir cambiar el proceso, integrar de otra manera o no intervenir técnicamente.</li>
+  </ul>
+  <p data-i18n-key="parrafo-13">También conviene tener presentes algunas prácticas que suelen terminar mal:</p>
+  <ul>
+    <li data-i18n-key-html="item-48"><strong>No empezar por microservicios:</strong> Conviene adoptarlos cuando el dolor del monolito empieza a notarse, no como punto de partida por defecto.</li>
+    <li data-i18n-key-html="item-49"><strong>No adoptarlos sin automatización ni observabilidad:</strong> Sin despliegue y monitoreo automatizados, los problemas se multiplican.</li>
+    <li data-i18n-key-html="item-50"><strong>No hacerlos demasiado pequeños:</strong> Dividir en exceso genera una sobrecarga y una complejidad que superan las ventajas. Conviene inclinarse por servicios más grandes y separarlos solo cuando haga falta.</li>
+    <li data-i18n-key-html="item-51"><strong>No convertirlos en un proyecto de SOA:</strong> La SOA apunta a estandarizar servicios en toda la empresa; los microservicios se ocupan de una aplicación. Confundir ambos alcances suele complicar el proyecto de más.</li>
+  </ul>
+  <p data-i18n-key="parrafo-14">La elección no se decide por preferencia tecnológica, sino por el acoplamiento real, las necesidades de escalado y despliegue, el tamaño y la madurez del equipo, y las restricciones del entorno. Si para un caso concreto otra opción tiene más sentido, lo decimos.</p>
+
+  <h2 data-i18n-key="subtitulo-08">Participación necesaria</h2>
+  <p data-i18n-key="parrafo-15">Una arquitectura no se define solo con conocimiento técnico. Quienes conocen el negocio y la operación saben cómo se organiza realmente el trabajo, qué reglas y excepciones existen, dónde están los cuellos de botella y qué partes cambian más seguido. Esa información es la que permite trazar límites razonables y no separar lo que debería quedar junto.</p>
+  <p data-i18n-key="parrafo-16">Para trabajar suele hacer falta:</p>
+  <ul>
+    <li data-i18n-key="item-52">Claridad sobre los procesos de negocio y sus reglas.</li>
+    <li data-i18n-key="item-53">Conocimiento de qué partes del sistema cambian, escalan o fallan con distinta frecuencia.</li>
+    <li data-i18n-key="item-54">Información sobre los sistemas existentes, sus interfaces y sus datos.</li>
+    <li data-i18n-key="item-55">Definiciones sobre seguridad, accesos y datos sensibles.</li>
+    <li data-i18n-key="item-56">Criterio para decidir qué conviene separar y qué no.</li>
+    <li data-i18n-key="item-57">Personas que puedan validar el resultado con criterio de negocio.</li>
+  </ul>
+  <p data-i18n-key="parrafo-17">El trabajo se hace en conjunto, comprender la situación, analizar alternativas, definir el alcance, diseñar, construir, probar y ajustar lo que haga falta. Nuestro aporte es el análisis, el criterio técnico, el diseño y la implementación; el contexto lo aportan quienes conocen la operación.</p>
+
+  <h2 data-i18n-key="subtitulo-09">Alcance y límites</h2>
+  <p data-i18n-key="parrafo-18">No prometemos resultados que dependan de factores que no controlamos. En un proyecto de microservicios, el alcance y el resultado dependen también de:</p>
+  <ul>
+    <li data-i18n-key="item-58">La claridad y la estabilidad de los requisitos funcionales.</li>
+    <li data-i18n-key="item-59">El estado, la documentación y la calidad de los datos de los sistemas involucrados.</li>
+    <li data-i18n-key="item-60">El tamaño y la organización de los equipos que vayan a operar el sistema.</li>
+    <li data-i18n-key="item-61">El mantenimiento posterior, que no termina el día de la puesta en marcha.</li>
+    <li data-i18n-key="item-62">La decisión de adoptar el enfoque de forma gradual o acotada a una parte del sistema.</li>
+  </ul>
+  <p data-i18n-key="parrafo-19">Por eso preferimos dimensionar el alcance a partir del análisis y no comprometer de antemano un resultado concreto. Lo que sí podemos comprometer es el trabajo, el relevamiento, el diseño, la implementación, las pruebas, la documentación y la puesta en marcha. Si el análisis muestra que otra alternativa conviene más, lo planteamos antes de avanzar.</p>
+
+
+
+  <hr style="margin-top: 7em; margin-bottom: 3em;">
+
+  <div class="pocas-palabras" id="en-pocas-palabras">
+    <h2 style="display: flex; align-items: center; margin: 0 0 1.6rem;">
+      <img src="res/content/en-pocas-palabras.svg" alt="" style="margin-right: 11px; margin-bottom: 0; border-radius: 0;">
+      <span data-i18n-key="pocas-palabras-subtitulo">En pocas palabras</span>
+    </h2>
+    <p data-i18n-key="pocas-palabras-1">Los microservicios son un estilo de arquitectura en el que una aplicación se compone de servicios pequeños e independientes, cada uno con una responsabilidad de negocio concreta, que se comunican mediante interfaces bien definidas.</p>
+    <p data-i18n-key="pocas-palabras-2">Abordan problemas de acoplamiento, escalado y velocidad de entrega, aparecen cuando partes de un sistema necesitan escalar, desplegarse o fallar de forma independiente, o cuando varios equipos quedan atados a un mismo ciclo. No son una respuesta al tamaño por sí solo y tienen un costo real, trasladan la complejidad del código a la infraestructura, la red y los datos.</p>
+  </div>
+
+  <hr style="margin: 3em 0;">
+
+  <button type="button" class="contacto" data-menu-item="contacto">
+    <img src="res/content/contacto.svg" alt="">
+    <span data-i18n-key="contacto">Si estás evaluando si los microservicios tienen sentido para tu sistema —o si ya tenés una arquitectura distribuida y querés revisar su diseño, su operación o su escalabilidad— podemos analizar el caso y evaluar qué alternativas conviene considerar. Si todavía no está definido, lo vemos juntos.</span>
+  </button>
+
+  <hr style="margin: 3em 0;">
+
+  <div class="preguntas-frecuentes" id="preguntas-frecuentes">
+    <h2 style="display: flex; align-items: center; margin: 0 0 1.6rem;">
+      <img src="res/content/preguntas-frecuentes.svg" alt="" style="margin-right: 11px; margin-bottom: 0; border-radius: 0;">
+      <span data-i18n-key="preguntas-frecuentes-subtitulo">Preguntas frecuentes</span>
+    </h2>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-01" style="cursor: pointer; font-weight: bold;">¿Los microservicios son siempre mejores que un monolito?</summary>
+      <p data-i18n-key="preguntas-frecuentes-02" style="margin-top: 0.5em;">No. Un monolito bien organizado es una opción válida y suele ser más simple de operar. Los microservicios resuelven problemas concretos de acoplamiento, escalado independiente o autonomía de equipos, y a cambio agregan complejidad operativa. La decisión depende del caso, no de una supuesta superioridad del enfoque.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-03" style="cursor: pointer; font-weight: bold;">¿Conviene empezar un proyecto directamente con microservicios?</summary>
+      <p data-i18n-key="preguntas-frecuentes-04" style="margin-top: 0.5em;">En general no. Es más prudente comenzar con una estructura simple y adoptar microservicios cuando aparezcan las necesidades que justifican su costo. En un MVP o con requisitos todavía en evolución, los límites son suposiciones y definirlos demasiado pronto obliga a rehacerlos después.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-05" style="cursor: pointer; font-weight: bold;">¿Qué diferencia hay entre microservicios y SOA?</summary>
+      <p data-i18n-key="preguntas-frecuentes-06" style="margin-top: 0.5em;">Ambos dividen sistemas en servicios, pero el alcance es distinto. La SOA (arquitectura orientada a servicios) fue un esfuerzo de toda la empresa por estandarizar cómo se comunican sus sistemas, con frecuencia alrededor de un bus central. Los microservicios se ocupan de una aplicación específica, con servicios más pequeños y autónomos. Un proyecto de microservicios que se convierte en un proyecto de estandarización de toda la organización suele volverse inmanejable.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-07" style="cursor: pointer; font-weight: bold;">¿Se puede migrar un sistema existente sin reescribirlo todo?</summary>
+      <p data-i18n-key="preguntas-frecuentes-08" style="margin-top: 0.5em;">Sí, y es lo habitual. La migración puede ser gradual, se identifican partes con límites claros y se extraen de a una, dejando el resto funcionando. Ese enfoque reduce el riesgo y permite validar cada paso, en lugar de reemplazar el sistema completo de una sola vez.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-09" style="cursor: pointer; font-weight: bold;">¿Es obligatorio usar contenedores y Kubernetes?</summary>
+      <p data-i18n-key="preguntas-frecuentes-10" style="margin-top: 0.5em;">No es una obligación en términos estrictos, pero en la práctica la operación de muchos servicios pide una forma reproducible de empaquetarlos y una plataforma que automatice despliegue, escalado y recuperación. Los contenedores y las herramientas de orquestación son hoy el camino más habitual para eso. La elección concreta depende del entorno y del equipo.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-11" style="cursor: pointer; font-weight: bold;">¿Cómo se maneja la consistencia de los datos entre servicios?</summary>
+      <p data-i18n-key="preguntas-frecuentes-12" style="margin-top: 0.5em;">Cada servicio administra sus propios datos, de modo que una operación que abarca varios servicios no puede resolverse con una transacción única. Se recurre a otros patrones —consistencia eventual, transacciones compensatorias o sagas— según el caso. Si las operaciones son estrictamente transaccionales y atómicas, un único esquema de datos puede resultar más simple y más adecuado.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-13" style="cursor: pointer; font-weight: bold;">¿Cuán "micro" debe ser un servicio?</summary>
+      <p data-i18n-key="preguntas-frecuentes-14" style="margin-top: 0.5em;">No hay una medida exacta. El criterio no es la cantidad de código, sino que el servicio tenga un límite claro, una responsabilidad definida y pueda operar de forma autónoma. Dividir en exceso genera más comunicación y más sobrecarga, es mejor inclinarse por servicios más grandes y separarlos solo cuando exista una razón concreta.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-15" style="cursor: pointer; font-weight: bold;">¿Qué información necesitan para analizar un caso?</summary>
+      <p data-i18n-key="preguntas-frecuentes-16" style="margin-top: 0.5em;">Una descripción del sistema actual y de los problemas que presenta (escalado, despliegues, fallos, coordinación entre equipos), las partes que cambian con distinta frecuencia, qué restricciones de infraestructura y seguridad hay y qué se espera mejorar. Con eso podemos plantear un primer análisis y, si hace falta, profundizar.</p>
+    </details>
+  </div>
+
+</article>

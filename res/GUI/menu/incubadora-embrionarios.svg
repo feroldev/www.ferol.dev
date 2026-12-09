@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="30"
+   height="33"
+   viewBox="0 0 29.999999 33"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="incubadora-embrionarios.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="20.988708"
+     inkscape:cx="14.555446"
+     inkscape:cy="16.84239"
+     inkscape:window-width="1680"
+     inkscape:window-height="981"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1"
+     showguides="true" />
+  <defs
+     id="defs1" />
+  <path
+     fill="currentColor"
+     d="m 22.93332,11.213121 c 0,2.885234 -2.338942,5.224172 -5.224172,5.224172 -2.885233,0 -5.224172,-2.338938 -5.224172,-5.224172 0,-2.8852284 2.338939,-5.2241662 5.224172,-5.2241662 2.88523,0 5.224172,2.3389378 5.224172,5.2241662 M 20.995947,8.6741649 C 20.810379,8.488129 20.250253,8.4756115 20.064687,8.661648 l -3.305389,3.266898 -1.563452,-1.564404 c -0.848408,-0.7135514 -1.980945,0.875091 -1.314711,1.469685 l 1.899699,1.899696 c 0.238748,0.292399 1.62894,0.453368 1.762516,0.163334 L 21.401663,9.9627953 C 21.587703,9.77723 21.317624,8.9655297 21.131588,8.779963 m -3.422438,8.607176 c 0.227964,0 0.452762,-0.01204 0.674394,-0.03609 -0.416669,0.702887 -0.962831,1.377282 -1.63849,2.02318 -0.03363,0.03211 -0.05707,0.07342 -0.06745,0.118732 l -0.50152,1.872886 H 8.7938581 L 8.2942374,19.492964 c -0.010371,-0.04533 -0.03382,-0.08661 -0.06744,-0.118735 C 6.4885737,17.714839 5.598565,15.855984 5.598565,13.827106 5.5979943,9.7340479 9.1464457,6.5439792 13.21636,6.9786911 9.5041871,10.917637 12.296614,17.386853 17.709149,17.387143 m -1.863607,5.699096 -0.275456,1.194912 c -0.210606,0.909816 -0.987557,1.577532 -1.918695,1.648937 l -0.164323,0.0055 H 11.481936 C 10.548028,25.936179 9.7222177,25.329861 9.4426054,24.438796 L 9.3989118,24.27922 9.1234553,23.086207 Z"
+     id="icono"
+     style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.999999"
+     sodipodi:nodetypes="cssscccccccccccccccccccccccccccccc"
+     inkscape:label="icono" />
+</svg>

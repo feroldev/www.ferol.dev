@@ -1,0 +1,45 @@
+{
+  "img-titulo": "res/content/contacto-titulo_es.png",
+  
+  "parrafo-01": "Cada proyecto, necesidad o problema tiene su propio contexto. Si tienes algo en mente, necesitas resolver una situación o quieres explorar una posibilidad, puedes contarnos de qué se trata. No necesitas tener definida una solución ni conocer los aspectos técnicos. Lo importante es que podamos entender qué necesitas y una vez definida juntos evaluemos cómo podemos abordarla.",
+  "parrafo-02": "Puedes contactarte con nosotros a través del formulario que ves a continuación, después de recibir tu mensaje, lo analizaremos y te responderemos al correo que nos indiques. ",
+  "correo-alternativo": "También puedes escribirnos a ",
+  
+  "form-motivo": "Seleccioná la opción que mejor represente el motivo de tu consulta. *",
+  
+  "form-motivo-opcion-1": "Desarrollo de software",
+  "form-motivo-opcion-2": "Consultoría y asesoramiento",
+  "form-motivo-opcion-3": "Problema técnico o necesidad de resolver una situación",
+  "form-motivo-opcion-4": "Integración de sistemas y automatización",
+  "form-motivo-opcion-5": "Proyecto propio o propuesta de colaboración",
+  "form-motivo-opcion-6": "Otro motivo",
+  
+  "form-nombre": "Nombre *",
+  
+  "form-organizacion": "Organización / Empresa",
+  
+  "form-correo": "Correo electrónico *",
+  
+  "form-mensaje": "Cuéntanos de qué se trata *",
+  
+  "boton-enviar": "Enviar mensaje",
+
+  "enviando": "Enviando…",
+  "error-envio": "No se pudo enviar el mensaje. Inténtalo de nuevo.",
+  
+  "error-motivo": "Selecciona un motivo de contacto.",
+  "error-nombre": "Ingresa tu nombre.",
+  "error-correo": "Ingresa tu correo electrónico.",
+  "error-correo-formato": "Ingresa un correo electrónico válido.",
+  "error-mensaje": "Cuéntanos de qué se trata.",
+  
+  "confirmacion-titulo": "¡Mensaje recibido!",
+  "confirmacion-mensaje-1": "Gracias por ponerte en contacto con { ferol.dev }.",
+  "confirmacion-mensaje-2": "Tu mensaje llegó correctamente. Vamos a revisarlo y te responderemos al correo electrónico que indicaste.",
+  "confirmacion-mensaje-3": "Si no ves nuestra respuesta en unos días, revisa la carpeta de correo no deseado.",
+  "enviar-otro": "Enviar otro mensaje",
+  
+  "campos-obligatorios": "* Campos obligatorios.",
+  "nota-politica-privacidad": "Al enviar el mensaje, se autoriza el tratamiento de la información proporcionada para gestionar y responder su consulta, de acuerdo con nuestra ",
+  "enlace-privacidad": "Política de privacidad"
+}

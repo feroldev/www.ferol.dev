@@ -1,0 +1,154 @@
+<article class="contenido" data-i18n-img-titulo="img-titulo">
+
+  <p data-i18n-key="parrafo-01">Los datos de una organización rara vez viven en un solo lugar. Se acumulan durante años en aplicaciones, servidores y bases de datos que cambian, se reemplaza un equipo, se actualiza un motor de base de datos, se adopta una plataforma en la nube, se integra o se da de baja una aplicación. Cada uno de esos movimientos obliga a trasladar la información de un entorno a otro sin perderla ni alterarla.</p>
+  <p data-i18n-key="parrafo-02">Migrar datos no es copiar archivos de un lado a otro. Los datos tienen estructura, relaciones, formatos, reglas y dependencias que no siempre son visibles. Cuando el traslado se planifica mal, aparecen registros incompletos, fechas o números mal interpretados, caracteres corruptos, procedimientos que dejan de funcionar y tiempos de interrupción mayores a los previstos. Muchos de esos problemas se descubren tarde, cuando el sistema de origen ya se dio de baja.</p>
+  <p data-i18n-key="parrafo-03">La migración de datos es el proceso de seleccionar, preparar, transformar y transferir información de un sistema a otro, y de validar que llegue completa y utilizable al destino. Abarca desde el análisis del origen y el diseño del mapeo hasta las pruebas, la puesta en producción y la verificación posterior. Según qué se mueva, puede tratarse de medios de almacenamiento, bases de datos, aplicaciones completas o entornos en la nube; a veces es una actualización de versión, otras un cambio de proveedor y otras el reemplazo del sistema que usa los datos.</p>
+  <span style="white-space: nowrap; display: inline-block;">
+    <button type="button" class="boton-seccion" data-scroll-to="en-pocas-palabras" data-i18n-key="pocas-palabras-subtitulo" data-i18n-atributo="aria-label title" aria-label="En pocas palabras" title="En pocas palabras">
+      <img src="res/content/en-pocas-palabras-boton.svg" alt="">
+    </button>
+    <button type="button" class="boton-seccion" data-scroll-to="preguntas-frecuentes" data-i18n-key="preguntas-frecuentes-subtitulo" data-i18n-atributo="aria-label title" aria-label="Preguntas frecuentes" title="Preguntas frecuentes">
+      <img src="res/content/preguntas-frecuentes-boton.svg" alt="">
+    </button>
+  </span>
+
+  <h2 data-i18n-key="subtitulo-01">Qué problemas puede abordar</h2>
+  <p data-i18n-key="parrafo-04">Algunas situaciones en las que suele considerarse una migración de datos:</p>
+  <ul>
+    <li data-i18n-key="item-01">Reemplazo o actualización de servidores, equipos de almacenamiento o infraestructura.</li>
+    <li data-i18n-key="item-02">Cambio o actualización de motor de base de datos, incluso entre tecnologías distintas.</li>
+    <li data-i18n-key="item-03">Traslado total o parcial a la nube, o entre entornos y proveedores de nube.</li>
+    <li data-i18n-key="item-04">Consolidación de varias bases de datos o sistemas en uno solo.</li>
+    <li data-i18n-key="item-05">Reemplazo de una aplicación —un ERP, un CRM, un sistema de gestión— por otra con un modelo de datos diferente.</li>
+    <li data-i18n-key="item-06">Fusiones, adquisiciones o reorganizaciones que obligan a unificar información.</li>
+    <li data-i18n-key="item-07">Necesidad de ordenar y limpiar los datos antes de analizarlos.</li>
+    <li data-i18n-key="item-08">Baja de un sistema heredado cuya información debe conservarse y seguir siendo accesible.</li>
+    <li data-i18n-key="item-09">Exigencias de seguridad, auditoría o cumplimiento normativo sobre los datos.</li>
+  </ul>
+  <p data-i18n-key="parrafo-05">Que existan estas señales no significa que migrar sea siempre la respuesta. Es el punto de partida para analizar qué conviene hacer.</p>
+
+  <h2 data-i18n-key="subtitulo-02">Qué podemos hacer</h2>
+  <p data-i18n-key="parrafo-06">Nuestro trabajo puede incluir:</p>
+  <ul>
+    <li data-i18n-key-html="item-10"><strong>Relevar el origen:</strong> tamaño, estructura, tipos de datos, calidad, duplicados, dependencias, procedimientos almacenados y disparadores.</li>
+    <li data-i18n-key-html="item-11"><strong>Definir el destino y el mapeo:</strong> qué se conserva, qué se transforma y qué se deja atrás.</li>
+    <li data-i18n-key-html="item-12"><strong>Diseñar la estrategia y planificar:</strong> enfoque, alcance, ventanas de interrupción, respaldo y plan de reversión.</li>
+    <li data-i18n-key-html="item-13"><strong>Ejecutar los procesos de extracción, transformación y carga (ETL):</strong> limpiar, normalizar y adaptar formatos y codificaciones de caracteres.</li>
+    <li data-i18n-key-html="item-14"><strong>Probar y validar:</strong> migrar subconjuntos en un entorno de prueba, comparar recuentos y muestras de datos y ejecutar pruebas de aceptación con quienes usan el sistema.</li>
+    <li data-i18n-key-html="item-15"><strong>Poner en producción y acompañar:</strong> realizar el corte final, monitorear el destino y dar de baja el origen.</li>
+    <li data-i18n-key-html="item-16"><strong>Documentar:</strong> el proceso, los criterios aplicados y las decisiones tomadas.</li>
+  </ul>
+  <p data-i18n-key="parrafo-07">La tecnología —herramientas ETL, utilidades del propio motor de base de datos, scripts, mecanismos de replicación o captura de cambios— se elige en función del origen, el destino y el volumen. Primero entendemos los datos y el problema; después decidimos con qué los movemos.</p>
+
+  <h2 data-i18n-key="subtitulo-03">Cómo puede abordarse</h2>
+  <p data-i18n-key="parrafo-08">No hay una única forma de migrar. La estrategia cambia según cuánta interrupción puede tolerar la operación, cuánto riesgo se está dispuesto a asumir y cuánta transformación requiere el destino. Algunos enfoques habituales:</p>
+  <ul>
+    <li data-i18n-key-html="item-17"><strong>En una sola operación (big bang):</strong> se traslada todo el conjunto de datos en un único evento, normalmente durante una ventana de inactividad planificada. Es más rápido y simple, pero concentra el riesgo, un fallo puede obligar a repetir el proceso completo.</li>
+    <li data-i18n-key-html="item-18"><strong>Por etapas o incremental:</strong> los datos se migran en partes más pequeñas mientras el sistema de origen sigue operando. Reduce el impacto y permite corregir solo las secciones que fallan, a costa de más coordinación y de mantener dos entornos en paralelo.</li>
+    <li data-i18n-key-html="item-19"><strong>Sin interrupción:</strong> se replica de forma continua lo que cambia en el origen hacia el destino, de modo que el corte final sea mínimo. Es útil en sistemas que no pueden detenerse, pero exige más preparación técnica.</li>
+    <li data-i18n-key-html="item-20"><strong>Traslado directo:</strong> el esquema se conserva y se mueve tal como está. Es el camino más corto cuando origen y destino son compatibles.</li>
+    <li data-i18n-key-html="item-21"><strong>Con rediseño:</strong> se adapta o se rehace el esquema y, a veces, las consultas y el código de la aplicación, para aprovechar mejor el destino. Es el de mayor esfuerzo y el que más transforma los datos en el camino.</li>
+  </ul>
+  <p data-i18n-key="parrafo-09">También conviene distinguir entre migraciones homogéneas, cuando origen y destino comparten la misma tecnología, y heterogéneas, cuando son motores distintos. Las heterogéneas requieren conversión de esquema, tipos de datos y funciones, y suelen concentrar la mayor parte de las dificultades.</p>
+  <span style="white-space: nowrap; display: inline-block;">
+    <button type="button" class="boton-seccion" data-scroll-to="en-pocas-palabras" data-i18n-key="pocas-palabras-subtitulo" data-i18n-atributo="aria-label title" aria-label="En pocas palabras" title="En pocas palabras">
+      <img src="res/content/en-pocas-palabras-boton.svg" alt="">
+    </button>
+    <button type="button" class="boton-seccion" data-scroll-to="preguntas-frecuentes" data-i18n-key="preguntas-frecuentes-subtitulo" data-i18n-atributo="aria-label title" aria-label="Preguntas frecuentes" title="Preguntas frecuentes">
+      <img src="res/content/preguntas-frecuentes-boton.svg" alt="">
+    </button>
+  </span>
+
+  <h2 data-i18n-key="subtitulo-04">Alternativas y consideraciones</h2>
+  <p data-i18n-key="parrafo-10">Migrar no es la única opción, y no siempre es la conveniente. Antes de definir un proyecto conviene evaluar, entre otras posibilidades:</p>
+  <ul>
+    <li data-i18n-key="item-22">Mejorar el uso del sistema actual, depurando datos y ajustando procesos, en lugar de trasladarlos.</li>
+    <li data-i18n-key="item-23">Integrar sistemas para que compartan información sin unificarla en un solo lugar.</li>
+    <li data-i18n-key="item-24">Migrar solo una parte de los datos y archivar o dar de baja el resto.</li>
+    <li data-i18n-key="item-25">Conservar el origen como respaldo mientras se valida el destino y desactivarlo después.</li>
+    <li data-i18n-key="item-26">Resolverlo con el equipo interno, con apoyo externo puntual o con herramientas nativas del proveedor.</li>
+  </ul>
+  <p data-i18n-key="parrafo-11">En algunos casos el problema de fondo no es dónde están los datos sino cómo se usan, y la respuesta puede ser un cambio de proceso o de aplicación antes que una migración. Si el análisis muestra que conviene otra cosa, lo decimos.</p>
+
+  <h2 data-i18n-key="subtitulo-05">Participación necesaria</h2>
+  <p data-i18n-key="parrafo-12">Una migración no se resuelve solo con conocimiento técnico. Quienes usan y administran los datos conocen su significado, sus reglas, sus excepciones y cuáles son realmente importantes; esa información no se deduce desde afuera.</p>
+  <h4 data-i18n-key="subtitulo-06">Para trabajar suele hacer falta:</h4>
+  <ul>
+    <li data-i18n-key="item-27">Acceso al sistema de origen y a su documentación, si existe.</li>
+    <li data-i18n-key="item-28">Conocimiento de qué datos son críticos y qué se puede descartar.</li>
+    <li data-i18n-key="item-29">Claridad sobre cuánto puede interrumpirse la operación y en qué momento.</li>
+    <li data-i18n-key="item-30">Personas que puedan validar los resultados con criterio de negocio.</li>
+    <li data-i18n-key="item-31">Decisiones sobre el destino y sus condiciones.</li>
+  </ul>
+  <p data-i18n-key="parrafo-13">El trabajo se hace en conjunto, comprender la situación, analizar alternativas, definir el alcance, probar, validar y ajustar.</p>
+
+  <h2 data-i18n-key="subtitulo-07">Alcance y límites</h2>
+  <p data-i18n-key="parrafo-14">No prometemos resultados que dependan de factores que no controlamos. En una migración, el resultado depende también de:</p>
+  <ul>
+    <li data-i18n-key="item-32">El estado y la calidad de los datos de origen.</li>
+    <li data-i18n-key="item-33">Las dependencias ocultas, los procedimientos y la lógica que viven dentro del sistema actual.</li>
+    <li data-i18n-key="item-34">La compatibilidad entre origen y destino.</li>
+    <li data-i18n-key="item-35">Los tiempos y las condiciones de proveedores externos.</li>
+    <li data-i18n-key="item-36">La ventana de inactividad que la operación pueda conceder.</li>
+  </ul>
+  <p data-i18n-key="parrafo-15">Por eso preferimos dimensionar el alcance a partir del análisis y no comprometer de antemano un resultado concreto. Lo que sí podemos comprometer es el trabajo, el relevamiento, la planificación, las pruebas, la validación, la documentación y un plan de reversión probado. Si el origen está demasiado degradado o el riesgo excede lo razonable, podemos recomendar no avanzar o hacerlo por etapas.</p>
+
+
+
+  <hr style="margin-top: 7em; margin-bottom: 3em;">
+
+  <div class="pocas-palabras" id="en-pocas-palabras">
+    <h2 style="display: flex; align-items: center; margin: 0 0 1.6rem;">
+      <img src="res/content/en-pocas-palabras.svg" alt="" style="margin-right: 11px; margin-bottom: 0; border-radius: 0;">
+      <span data-i18n-key="pocas-palabras-subtitulo">En pocas palabras</span>
+    </h2>
+    <p data-i18n-key="pocas-palabras-1">La migración de datos es el proceso de seleccionar, preparar, transformar y trasladar información de un sistema a otro, y de validar que llegue completa y utilizable. No es copiar archivos, los datos tienen estructura, relaciones y reglas que hay que comprender antes de moverlos.</p>
+    <p data-i18n-key="pocas-palabras-2">Aborda situaciones como el reemplazo de servidores o bases de datos, el pasaje a la nube, la consolidación de sistemas, el recambio de aplicaciones o la baja de sistemas heredados. Cuando se planifica mal, el costo aparece como pérdida o corrupción de datos, procedimientos que dejan de funcionar y tiempos de interrupción mayores a los previstos.</p>
+    <p data-i18n-key="pocas-palabras-3">Podemos relevar el origen, diseñar el mapeo y la estrategia, ejecutar la extracción, transformación y carga, probar y validar los datos y acompañar la puesta en producción, con respaldo y plan de reversión. También podemos concluir que conviene migrar por etapas, migrar solo una parte o no migrar todavía.</p>
+  </div>
+
+  <hr style="margin: 3em 0;">
+
+  <button type="button" class="contacto" data-menu-item="contacto">
+    <img src="res/content/contacto.svg" alt="">
+    <span data-i18n-key="contacto">Si estás por cambiar un sistema, una base de datos o un proveedor, y necesitás mover la información sin sorpresas, podemos analizar la situación y evaluar qué estrategia tiene sentido, qué se conserva, qué se transforma, cuánto puede interrumpirse la operación y cómo validar que los datos llegaron completos. Si todavía no lo tenés definido, lo vemos juntos.</span>
+  </button>
+
+  <hr style="margin: 3em 0;">
+
+  <div class="preguntas-frecuentes" id="preguntas-frecuentes">
+    <h2 style="display: flex; align-items: center; margin: 0 0 1.6rem;">
+      <img src="res/content/preguntas-frecuentes.svg" alt="" style="margin-right: 11px; margin-bottom: 0; border-radius: 0;">
+      <span data-i18n-key="preguntas-frecuentes-subtitulo">Preguntas frecuentes</span>
+    </h2>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-01" style="cursor: pointer; font-weight: bold;">¿Migrar datos es lo mismo que hacer una copia de seguridad?</summary>
+      <p data-i18n-key="preguntas-frecuentes-02" style="margin-top: 0.5em;">No. Una copia de seguridad conserva una imagen del sistema para poder restaurarlo; una migración define un nuevo entorno para los datos y, en general, deja el anterior atrás. El respaldo es una parte indispensable del proceso —permite volver atrás si algo falla—, pero no es la migración.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-03" style="cursor: pointer; font-weight: bold;">¿Migración de datos y conversión de datos son lo mismo?</summary>
+      <p data-i18n-key="preguntas-frecuentes-04" style="margin-top: 0.5em;">No exactamente. La conversión transforma los datos a un nuevo formato; la migración traslada la información a otro sistema, que puede o no requerir conversión. Una migración puede incluir conversión, pero no siempre lo hace.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-05" style="cursor: pointer; font-weight: bold;">¿Siempre hay que detener el sistema?</summary>
+      <p data-i18n-key="preguntas-frecuentes-06" style="margin-top: 0.5em;">No necesariamente. Depende de la estrategia. Algunas migraciones se hacen durante una ventana de inactividad; otras se apoyan en replicación continua para que el corte final sea mínimo. La elección depende de cuánta interrupción tolera la operación y del tipo de datos.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-07" style="cursor: pointer; font-weight: bold;">¿Cuánto tiempo lleva una migración?</summary>
+      <p data-i18n-key="preguntas-frecuentes-08" style="margin-top: 0.5em;">No hay una respuesta única. Influyen el volumen y la calidad de los datos, la cantidad de transformaciones necesarias, la compatibilidad entre origen y destino y la ventana de inactividad disponible. Preferimos estimarlo después de relevar el caso, no antes.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-09" style="cursor: pointer; font-weight: bold;">¿Se puede migrar un sistema antiguo cuyo proveedor ya no existe?</summary>
+      <p data-i18n-key="preguntas-frecuentes-10" style="margin-top: 0.5em;">Muchas veces sí, pero es donde suelen concentrarse las dificultades, puede faltar documentación, código fuente o soporte del fabricante. En esos casos el análisis previo es todavía más importante y, a veces, hay que reconstruir parte del conocimiento antes de mover los datos.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-11" style="cursor: pointer; font-weight: bold;">¿Qué pasa con los procedimientos almacenados y la lógica dentro de la base de datos?</summary>
+      <p data-i18n-key="preguntas-frecuentes-12" style="margin-top: 0.5em;">Forman parte de la migración. Si el origen no solo almacena datos sino que también contiene lógica —procedimientos, disparadores, reglas—, hay que decidir si esa lógica se migra, se reescribe o se traslada a la aplicación. Ignorarla es una causa frecuente de fallas silenciosas.</p>
+    </details>
+    <details style="margin-bottom: 1em;">
+      <summary data-i18n-key="preguntas-frecuentes-13" style="cursor: pointer; font-weight: bold;">¿Qué información necesitan para analizar un caso?</summary>
+      <p data-i18n-key="preguntas-frecuentes-14" style="margin-top: 0.5em;">Una descripción de la situación actual, qué sistemas y bases de datos existen, qué motor usan, cuántos datos hay, qué aplicación los usa, por qué se quiere migrar y qué restricciones de tiempo o de operación hay. Con eso podemos plantear un primer análisis y, si hace falta, profundizar.</p>
+    </details>
+  </div>
+
+</article>

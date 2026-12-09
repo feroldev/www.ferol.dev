@@ -1,0 +1,48 @@
+{
+  "img-titulo": "res/content/inicio-titulo.png",
+
+  "subtitulo-01": "Bem-vindo(a) a { ferol.dev }",
+  "parrafo-01": "Um espaço profissional dedicado ao desenvolvimento de soluções tecnológicas focadas em resolver necessidades concretas.",
+  "parrafo-02": "Cada organização, atividade ou projeto tem necessidades particulares. O desafio não é apenas desenvolver uma aplicação ou incorporar uma tecnologia, mas compreender qual necessidade concreta deve ser resolvida, avaliar as alternativas disponíveis e determinar qual solução pode agregar um valor real.",
+  "parrafo-03": "Do desenvolvimento de sistemas sob medida até a integração de tecnologias, nosso trabalho se orienta a transformar necessidades concretas em soluções funcionais, viáveis e adaptadas ao seu contexto.",
+
+  "subtitulo-02": "O que podemos abordar?",
+  "parrafo-04": "As necessidades podem ser muito diferentes: desenvolver uma aplicação, ampliar um sistema existente, conectar ferramentas que trabalham separadamente, automatizar tarefas, integrar serviços ou transformar informações para utilizá-las em outro ambiente.",
+  "parrafo-05": "As áreas de trabalho do { ferol.dev } incluem:",
+  "item-01": "<strong>Desenvolvimento de software:</strong> aplicações e sistemas adaptados a necessidades específicas.",
+  "item-02": "<strong>Integração de sistemas:</strong> conexão de aplicações, serviços e fontes de informação.",
+  "item-03": "<strong>Backend e APIs:</strong> serviços e funcionalidades que permitem comunicar aplicações e organizar a lógica de um sistema.",
+  "item-04": "<strong>Automação TI:</strong> redução de tarefas repetitivas e melhoria de processos por meio de soluções tecnológicas.",
+  "item-05": "<strong>Migração de dados:</strong> transformação e transferência de informações entre sistemas ou estruturas diferentes.",
+  "item-06": "<strong>Consultoria em TI:</strong> análise de necessidades e avaliação de alternativas técnicas.",
+  "parrafo-06": "O alcance de cada trabalho depende da situação concreta. Nem todas as necessidades exigem desenvolver algo novo, nem todas as soluções precisam da mesma tecnologia.",
+
+  "subtitulo-03": "Experiência que se transforma em soluções",
+  "parrafo-07": "O trabalho no { ferol.dev } se apoia na experiência em desenvolvimento de software, análise funcional e integração de sistemas, junto com o conhecimento de processos operacionais e de gestão.",
+  "parrafo-08": "A trajetória inclui o desenvolvimento de aplicações sob medida, a evolução de sistemas existentes, serviços backend e APIs REST, e a participação em processos de migração e transformação de dados.",
+  "parrafo-09": "Também compreende projetos próprios como sistemas contábeis, financeiros e de produção de seguros, e outros voltados à construção de ferramentas e componentes reutilizáveis, entre eles um framework RAD modular em desenvolvimento.",
+  "parrafo-10": "Essa combinação permite abordar os problemas considerando tanto os aspectos técnicos quanto as necessidades das pessoas e das organizações que utilizam as soluções.",
+
+  "subtitulo-04": "Uma solução começa por compreender o problema",
+  "parrafo-11": "Um pedido inicial nem sempre descreve por completo a necessidade que o origina. Às vezes é preciso desenvolver uma funcionalidade, integrar ferramentas, adaptar um processo ou aproveitar melhor um sistema que já existe.",
+  "parrafo-12": "Por isso, o ponto de partida é compreender o contexto, identificar as restrições e avaliar as alternativas antes de decidir como intervir.",
+  "parrafo-13": "O objetivo não é incorporar tecnologia sem necessidade, mas encontrar uma resposta adequada ao problema, aos recursos disponíveis e aos resultados que se buscam.",
+
+  "subtitulo-05": "Ideias, ferramentas e projetos em evolução",
+  "parrafo-14": "Além dos serviços profissionais, o { ferol.dev } reúne produtos próprios e projetos em diferentes etapas de desenvolvimento.",
+  "parrafo-15": "A Incubadora é o espaço dedicado a explorar ideias, dar-lhes uma estrutura inicial e avaliar seu potencial antes de comprometer recursos em uma implementação mais ampla.",
+  "parrafo-16": "Algumas iniciativas podem se tornar ferramentas independentes; outras podem evoluir até se integrarem a projetos de maior alcance. Nem todas precisam chegar a se tornar produtos terminados; explorar uma ideia também pode servir para aprender, validar uma possibilidade ou descartar uma alternativa a tempo.",
+
+  "subtitulo-06": "Você tem uma necessidade para analisar?",
+  "parrafo-17": "Se você precisa desenvolver uma solução, integrar sistemas, melhorar um processo ou avaliar uma alternativa tecnológica, podemos começar por compreender a situação e determinar quais opções fazem sentido.",
+  "parrafo-18": "Não é preciso chegar com uma solução definida. Uma descrição do problema, do que você precisa conseguir e das condições que devem ser respeitadas pode ser um bom ponto de partida.",
+
+
+
+  "servicios-boton": "Explorar os Serviços..",
+  "acerca-capacidades-boton": "Conhecer as Capacidades..",
+  "productos-boton": "Explorar os Produtos..",
+  "incubadora-boton": "Explorar os Projetos..",
+  "acerca-metodo-boton": "Conhecer nosso Método de trabalho..",
+  "contacto-boton": "Contatar { ferol.dev }.."
+}

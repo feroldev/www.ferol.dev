@@ -1,0 +1,14 @@
+{
+  "titulo": "User Login",
+  "usuarioLabel": "User / email",
+  "passwordLabel": "Password",
+  "botonLogin": "Login",
+  "olvidoPassword": "Forgot your password?",
+  "mostrarPassword": "Show password",
+  "ocultarPassword": "Hide password",
+  "mostrarCorto": "Show",
+  "ocultarCorto": "Hide",
+  "errorUsuario": "Enter your username or email.",
+  "errorPassword": "Enter your password.",
+  "errorCredenciales": "Incorrect username or password."
+}

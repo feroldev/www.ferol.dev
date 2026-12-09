@@ -1,0 +1,54 @@
+{
+  "img-titulo": "res/content/acerca/metodo-titulo_en.png",
+
+  "subtitulo-01": "A way of approaching problems",
+  "parrafo-01": "At { ferol.dev }, the work is guided by principles that help to understand needs, evaluate alternatives, and build solutions suited to the context. It is not a closed methodology or a mandatory sequence of stages; the process adapts to the problem and to the available information.",
+  "parrafo-02": "Experience in systems development, functional analysis, and work with clients reinforces a central idea: it is not only about building software, but about understanding a problem together with those who know it, determining what can and should be done, and working to turn that understanding into a real solution.",
+
+  "subtitulo-02": "Understand before solving",
+  "parrafo-03": "The initial request is a starting point, not necessarily a complete description of the problem. Before choosing a solution, it is important to understand what happens, what should happen, who is involved, how the current processes work, what information comes into play, and what constraints exist.",
+  "parrafo-04": "Those who know the context provide information that cannot be replaced by technical knowledge alone. Listening and asking questions makes it possible to build a shared understanding and reduce the risk of solving something different from what is actually needed.",
+  "parrafo-05": "You cannot correctly solve what you do not correctly understand.",
+
+  "subtitulo-03": "Distinguish the request, the problem, and the solution",
+  "parrafo-06": "Requesting an application, for example, does not mean that developing a new application is necessarily the best answer. Behind the request there may be a repetitive process, duplicated information, a missing integration, or a tool that is not being used properly.",
+  "parrafo-07": "That is why the request does not automatically become a definitive specification, and the solution is not decided before analyzing the problem. Keeping these concepts separate makes it possible to evaluate alternatives without assuming that the first idea is the right one.",
+
+  "subtitulo-04": "Technology is a means, not the goal",
+  "parrafo-08": "Not every problem needs new software, and not every technological intervention requires developing from scratch. Depending on the case, it may be appropriate to configure an existing tool, adapt a system, integrate applications, automate a task, migrate information, change a process, or combine several alternatives.",
+  "parrafo-09": "It may also happen that a technological intervention is not necessary, or that the problem requires the involvement of another specialist. Recognizing this is part of seeking an appropriate solution; it is not a failure of the work.",
+
+  "subtitulo-05": "Analyze and decide with sufficient information",
+  "parrafo-10": "The analysis must be proportional to the problem. Its purpose is to understand the alternatives, the available resources, the constraints, the costs, and the expected results; not to turn every project into a bureaucratic process.",
+  "parrafo-11": "It is not always possible to know everything in advance. The decision must be based on sufficient information to be reasonable in the available context. When a significant uncertainty could change the course of the project, it is advisable to try to reduce it before taking on larger commitments.",
+
+  "subtitulo-06": "Prototype and validate to learn",
+  "parrafo-12": "A prototype or a proof of concept can help to verify an idea, explore a technology, validate an interaction, test an integration, or show a concrete proposal. It does not have to be a small version of the final product; its usefulness lies in enabling learning and reducing uncertainty.",
+  "parrafo-13": "Validation is also not limited to checking that something compiles or works technically. When appropriate, it is necessary to review with the people involved whether the solution responds to the need, can be used in the real context, and fulfills the agreed purpose.",
+  "parrafo-14": "Build something small to learn before committing to something big.",
+
+  "subtitulo-07": "Build the agreed solution",
+  "parrafo-15": "Once the problem is understood and the alternatives have been evaluated, it is possible to move forward with the implementation that makes sense for the case. This may include developing, integrating, adapting, configuring, automating, migrating, documenting, or using existing solutions.",
+  "parrafo-16": "The implementation must materialize the agreed solution, within a shared scope and shared expectations. It is not about promising impossible results, but about clearly defining what is to be solved, what will be done, what is left out, and what the relevant limitations are.",
+
+  "subtitulo-08": "Recognize the limits",
+  "parrafo-17": "Every project is conditioned by the available knowledge, the technology, the resources, the time, the budget, and the context. There are also limits in the capabilities of those who participate.",
+  "parrafo-18": "When something arises that is unknown or cannot be solved with the current resources, it is appropriate to evaluate whether it is worth researching, learning, consulting documentation, asking for collaboration, bringing in another specialist, changing strategy, or recognizing that it is not viable within the existing scope.",
+  "parrafo-19": "Not knowing something does not invalidate the process; hiding it can.",
+
+  "subtitulo-09": "Iterate when necessary",
+  "parrafo-20": "Work does not always move forward in a straight line. A prototype can show that an idea does not work; a validation can reveal that a need was misinterpreted; and the implementation can uncover a constraint that had not been identified.",
+  "parrafo-21": "When new information appears, it is reasonable to analyze again, review a decision, or adjust the solution. Iterating is not a goal in itself; it makes sense when it allows learning, correcting course, or improving the result.",
+
+  "subtitulo-10": "In short",
+  "item-01": "Understand before solving.",
+  "item-02": "Work together with those who know the problem.",
+  "item-03": "Distinguish the request from the need and from the solution.",
+  "item-04": "Use technology as a means, not as a goal.",
+  "item-05": "Analyze and decide with sufficient information.",
+  "item-06": "Prototype and validate when it helps reduce uncertainty.",
+  "item-07": "Recognize the limits and seek collaboration when needed.",
+  "item-08": "Build viable solutions, consistent with the purpose and the context.",
+  "item-09": "Review the course when new information requires it.",
+  "parrafo-22": "The purpose is not to apply a rigid method or to build technology for the sake of building it. It is to work collaboratively to understand what is needed, decide what is worth doing, and develop a realistic solution that responds to the problem."
+}

@@ -1,0 +1,28 @@
+<article class="contenido" data-i18n-img-titulo="img-titulo">
+  
+  <h2 data-i18n-key="titulo">titulo</h2>
+  
+  <form class="login-form" novalidate>
+    <div class="login-campo">
+      <label class="login-label" for="login-usuario" data-i18n-key="usuarioLabel">usuarioLabel</label>
+      <input class="login-input" id="login-usuario" name="usuario" type="text" autocomplete="username" required aria-describedby="login-mensaje" />
+    </div>
+    
+    <div class="login-campo">
+      <label class="login-label" for="login-password" data-i18n-key="passwordLabel">passwordLabel</label>
+      <div class="login-password">
+        <input class="login-input" id="login-password" name="password" type="password" autocomplete="current-password" required aria-describedby="login-mensaje" />
+        <button type="button" class="login-toggle" aria-pressed="false" aria-label="Mostrar contraseña">
+          <span class="login-toggle-texto">Mostrar</span>
+        </button>
+      </div>
+    </div>
+    
+    <p class="login-mensaje" id="login-mensaje" role="alert" hidden></p>
+    
+    <button type="submit" class="login-boton" data-i18n-key="botonLogin">botonLogin</button>
+    
+    <button type="button" class="login-olvido" disabled data-i18n-key="olvidoPassword">olvidoPassword</button>
+  </form>
+  
+</article>

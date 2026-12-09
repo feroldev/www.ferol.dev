@@ -1,0 +1,52 @@
+{
+  "subtitulo-01": "Uma forma de abordar os problemas",
+  "parrafo-01": "No { ferol.dev }, o trabalho se orienta por princípios que ajudam a compreender as necessidades, avaliar alternativas e construir soluções adequadas ao contexto. Não se trata de uma metodologia fechada nem de uma sequência obrigatória de etapas; o processo se adapta ao problema e à informação disponível.",
+  "parrafo-02": "A experiência em desenvolvimento de sistemas, análise funcional e trabalho com clientes reforça uma ideia central: não se trata somente de construir software, mas de compreender um problema junto com quem o conhece, determinar o que pode e o que convém fazer, e trabalhar para transformar essa compreensão em uma solução real.",
+
+  "subtitulo-02": "Compreender antes de resolver",
+  "parrafo-03": "O pedido inicial é um ponto de partida, não necessariamente uma descrição completa do problema. Antes de escolher uma solução, é importante entender o que acontece, o que deveria acontecer, quem participa, como funcionam os processos atuais, qual informação intervém e quais restrições existem.",
+  "parrafo-04": "Quem conhece o contexto fornece informações que não podem ser substituídas apenas por conhecimento técnico. Ouvir e perguntar permite construir uma compreensão compartilhada e reduzir o risco de resolver algo diferente do que realmente é necessário.",
+  "parrafo-05": "Não se pode resolver corretamente aquilo que não se compreende corretamente.",
+
+  "subtitulo-03": "Diferenciar o pedido, o problema e a solução",
+  "parrafo-06": "Pedir uma aplicação, por exemplo, não significa que desenvolver uma aplicação nova seja necessariamente a melhor resposta. Por trás do pedido pode haver um processo repetitivo, informação duplicada, uma integração inexistente ou uma ferramenta que não está sendo aproveitada adequadamente.",
+  "parrafo-07": "Por isso, o pedido não se converte automaticamente em uma especificação definitiva, e a solução não se decide antes de analisar o problema. Manter separados esses conceitos permite avaliar alternativas sem dar por certo que a primeira ideia é a correta.",
+
+  "subtitulo-04": "A tecnologia é um meio, não o objetivo",
+  "parrafo-08": "Nem todo problema precisa de software novo, e nem toda intervenção tecnológica exige desenvolver do zero. Dependendo do caso, pode convir configurar uma ferramenta existente, adaptar um sistema, integrar aplicações, automatizar uma tarefa, migrar informações, mudar um processo ou combinar várias alternativas.",
+  "parrafo-09": "Também pode acontecer que uma intervenção tecnológica não seja necessária ou que o problema exija a participação de outro especialista. Reconhecer isso faz parte de buscar uma solução adequada; não representa um fracasso do trabalho.",
+
+  "subtitulo-05": "Analisar e decidir com informação suficiente",
+  "parrafo-10": "A análise deve ser proporcional ao problema. Seu propósito é compreender as alternativas, os recursos disponíveis, as restrições, os custos e os resultados esperados; não transformar cada projeto em um processo burocrático.",
+  "parrafo-11": "Nem sempre é possível conhecer tudo de antemão. A decisão deve se apoiar em informação suficiente para ser razoável no contexto disponível. Quando uma incerteza importante pode mudar o rumo do projeto, convém tentar reduzi-la antes de assumir compromissos maiores.",
+
+  "subtitulo-06": "Prototipar e validar para aprender",
+  "parrafo-12": "Um protótipo ou uma prova de conceito pode ajudar a verificar uma ideia, explorar uma tecnologia, validar uma interação, testar uma integração ou mostrar uma proposta concreta. Não precisa ser uma versão pequena do produto final; sua utilidade está em permitir aprender e reduzir a incerteza.",
+  "parrafo-13": "A validação também não se limita a verificar que algo compila ou funciona tecnicamente. Quando for apropriado, é necessário revisar com as pessoas envolvidas se a solução responde à necessidade, pode ser utilizada no contexto real e cumpre o propósito acordado.",
+  "parrafo-14": "Construir algo pequeno para aprender antes de se comprometer com algo grande.",
+
+  "subtitulo-07": "Construir a solução acordada",
+  "parrafo-15": "Uma vez compreendido o problema e avaliadas as alternativas, é possível avançar com a implementação que faça sentido para o caso. Isso pode incluir desenvolver, integrar, adaptar, configurar, automatizar, migrar, documentar ou utilizar soluções existentes.",
+  "parrafo-16": "A implementação deve materializar a solução acordada, dentro de um escopo e de expectativas compartilhadas. Não se trata de prometer resultados impossíveis, mas de definir com clareza o que se busca resolver, o que será feito, o que fica de fora e quais são as limitações relevantes.",
+
+  "subtitulo-08": "Reconhecer os limites",
+  "parrafo-17": "Todo projeto é condicionado pelo conhecimento disponível, pela tecnologia, pelos recursos, pelo tempo, pelo orçamento e pelo contexto. Também existem limites nas capacidades de quem participa.",
+  "parrafo-18": "Quando aparece algo que não se conhece ou não pode ser resolvido com os recursos atuais, cabe avaliar se convém investigar, aprender, consultar documentação, pedir colaboração, incorporar outro especialista, mudar de estratégia ou reconhecer que não é viável dentro do escopo existente.",
+  "parrafo-19": "Não saber algo não invalida o processo; ocultá-lo pode.",
+
+  "subtitulo-09": "Iterar quando for necessário",
+  "parrafo-20": "O trabalho nem sempre avança em linha reta. Um protótipo pode demonstrar que uma ideia não funciona; uma validação pode revelar que uma necessidade foi mal interpretada; e a implementação pode descobrir uma restrição que não havia sido identificada.",
+  "parrafo-21": "Quando aparece informação nova, é razoável voltar a analisar, revisar uma decisão ou ajustar a solução. Iterar não é um objetivo por si só; faz sentido quando permite aprender, corrigir o rumo ou melhorar o resultado.",
+
+  "subtitulo-10": "Em poucas palavras",
+  "item-01": "Compreender antes de resolver.",
+  "item-02": "Trabalhar junto com quem conhece o problema.",
+  "item-03": "Diferenciar o pedido da necessidade e da solução.",
+  "item-04": "Utilizar a tecnologia como meio, não como objetivo.",
+  "item-05": "Analisar e decidir com informação suficiente.",
+  "item-06": "Prototipar e validar quando ajudar a reduzir a incerteza.",
+  "item-07": "Reconhecer os limites e buscar colaboração quando for necessário.",
+  "item-08": "Construir soluções viáveis, condizentes com o propósito e o contexto.",
+  "item-09": "Revisar o rumo quando a nova informação o exigir.",
+  "parrafo-22": "O propósito não é aplicar um método rígido nem construir tecnologia por construir. É trabalhar de forma colaborativa para compreender o que é necessário, decidir o que convém fazer e desenvolver uma solução realista que responda ao problema."
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="27"
+   height="30"
+   viewBox="0 0 27 30"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="productos-contagro.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="23.195517"
+     inkscape:cx="13.343096"
+     inkscape:cy="15.110678"
+     inkscape:window-width="1680"
+     inkscape:window-height="981"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1"
+     showguides="true" />
+  <defs
+     id="defs1" />
+  <g
+     id="icono"
+     inkscape:label="icono"
+     transform="matrix(1.0188621,0,0,1.0188621,0.32545226,0.11337218)"
+     style="stroke-width:0.981487">
+    <path
+       id="path2"
+       style="fill:#2c2c2c;fill-opacity:1;stroke-width:0.925359"
+       d="M 7.2937602,3.9248148 C 6.0694466,3.9250156 5.0238914,4.8108756 4.8225601,6.0185216 L 3.9092104,11.513351 c -4.01042964,2.33908 -4.47114784,7.953557 -0.8949354,10.91416 3.5762122,2.960605 9.007696,1.461629 10.556923,-2.914984 h 3.75836 c -0.02599,0.18184 -0.03867,0.36685 -0.03867,0.556112 -3.69e-4,2.768293 2.804572,4.652973 5.367771,3.607363 2.563198,-1.045613 3.249535,-4.354538 1.31294,-6.332681 v -3.119384 c 0,-1.998304 -1.620109,-3.618411 -3.618411,-3.618411 H 18.961066 V 8.1011798 c 0,-1.1133067 -1.670178,-1.1133067 -1.670178,0 v 2.5043462 h -2.35519 L 14.173346,6.0185216 C 13.971877,4.8100443 12.92546,3.9239268 11.700304,3.9248148 Z m 3.4839868,3.6607644 h 1.858004 v 5.6182058 l -1.858004,1.723579 z M 7.1593358,9.8631128 H 9.1388739 V 14.301277 L 8.1481841,13.277442 7.1593358,14.301277 Z m 6.5591762,2.6464522 h 3.697593 v 3.658923 h -1.502607 v -1.17115 L 10.862453,20.048383 8.2641943,17.814727 5.5186209,20.560301 H 3.4691085 l 4.7214285,-4.721429 2.598259,2.231814 4.100866,-4.099025 h -1.17115 z M 3.4691085,13.441329 h 1.8580036 v 2.721635 l -1.8580036,1.762249 z"
+       sodipodi:nodetypes="cccscccscsscssccccccccccccccccccccccccccccccccccc" />
+  </g>
+</svg>
