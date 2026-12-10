@@ -182,6 +182,19 @@
    * Si el fetch falla (destino inexistente/offline) muestra content/404-content.html
    * y usa su propio índice de textos ("content/404-content").
    */
+  /**
+   * Comprueba si el HTML recibido es un fragmento de contenido válido
+   * (raíz <article class="contenido">) y no una página HTML completa.
+   * El hosting sirve index.html con 200 para rutas inexistentes (fallback
+   * SPA), así que validamos por contenido además de por status HTTP.
+   */
+  function esFragmentoContenido(html) {
+    if (/<\s*!doctype/i.test(html)) return false;
+    if (/<\s*html[\s>]/i.test(html)) return false;
+    if (/<\s*body[\s>]/i.test(html)) return false;
+    return /<article\b[^>]*class="[^"]*\bcontenido\b/i.test(html);
+  }
+
   async function mostrarContenido(nodo) {
     indiceTextoActual = nodo.destino.replace('.html', '');
     let html = null;
@@ -189,11 +202,13 @@
       const respuesta = await fetch(nodo.destino);
       if (!respuesta.ok) throw new Error('HTTP ' + respuesta.status);
       html = await respuesta.text();
+      if (!esFragmentoContenido(html)) throw new Error('No es un fragmento de contenido.');
     } catch (error) {
       try {
         const respuesta = await fetch('content/404-content.html');
         if (!respuesta.ok) throw new Error('HTTP ' + respuesta.status);
         html = await respuesta.text();
+        if (!esFragmentoContenido(html)) throw new Error('No es un fragmento de contenido.');
         indiceTextoActual = 'content/404-content';
       } catch (error2) {
         html = '<article class="contenido"><h2>Error</h2><p>No se pudo cargar el contenido.</p></article>';
