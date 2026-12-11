@@ -1104,6 +1104,27 @@ body {
   }
 }
 
+@media (max-height: 511px) {
+  /* En alturas bajas (celular apaisado, ventana muy baja) ocultamos los
+     hexágonos (central y secundarios) y las bandas para que quede solo
+     el menú y conserve al menos tres ítems visibles. */
+  .hexagono-central,
+  .hexagonos-secundarios,
+  .banda-panel {
+    display: none;
+  }
+
+  .panel-lateral {
+    grid-template-rows: 0 0 minmax(0, 1fr) 0 0;
+  }
+
+  .franja-menu {
+    grid-row: 3;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .panel-lateral,
   .boton-panel,
