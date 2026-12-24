@@ -9,8 +9,8 @@
   --altura-banda: 34px;
   --ancho-panel: 237px;
   --ancho-resto-visible-panel: 30px;
-  --alto-hex-central: calc(237px * 262 / 237);
-  --alto-hex-secundario: calc(81px * 90 / 81);
+  --alto-hex-central: 262px;
+  --alto-hex-secundario: 90px;
   --ancho-hex-grupo: 37px;
   --ancho-hex-subnivel: 30px;
   --ancho-hex-final: 27px;
@@ -108,6 +108,29 @@ body {
 .hexagono-central:focus-visible {
   outline: 1px solid rgba(255, 255, 255, 0.6);
   outline-offset: 2px;
+}
+
+/* Capas del hexágono central: fondo → animación → marco (apiladas por orden DOM). */
+.hex-capa {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hex-animacion {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+/* El SVG inyectado es inline; forzarlo a bloque evita el hueco de línea base
+   y garantiza que llene exactamente la capa (237x262). */
+.hex-animacion svg {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .franja-menu {

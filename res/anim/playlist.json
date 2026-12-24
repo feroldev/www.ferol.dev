@@ -1,0 +1,14 @@
+{
+  "delay": 16,
+  "playlist": [
+    {
+      "tipo": "SVG",
+      "path": "/res/anim/isologo.svg"
+    },
+    {
+      "tipo": "SVG",
+      "path": "/res/anim/faltante.svg"
+    }
+  ]
+}
+

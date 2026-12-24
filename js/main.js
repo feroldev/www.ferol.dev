@@ -305,16 +305,20 @@
   // ---------------------------------------------------------------
   // Formulario de contacto (content/contacto.html)
   // ---------------------------------------------------------------
-  // Datos de EmailJS (service/template/public key) desde config.json,
-  // cargados una sola vez y cacheados.
-  let configEmailjs = null;
-  async function obtenerConfigEmailjs() {
-    if (configEmailjs) return configEmailjs;
+  // Configuración general del sitio (config.json), cargada una sola vez.
+  let configSitio = null;
+  async function obtenerConfig() {
+    if (configSitio) return configSitio;
     const respuesta = await fetch('config.json');
     if (!respuesta.ok) throw new Error('No se pudo cargar la configuración.');
-    const config = await respuesta.json();
-    configEmailjs = config.emailjs || {};
-    return configEmailjs;
+    configSitio = await respuesta.json();
+    return configSitio;
+  }
+
+  // Datos de EmailJS (service/template/public key) desde config.json.
+  async function obtenerConfigEmailjs() {
+    const config = await obtenerConfig();
+    return config.emailjs || {};
   }
 
   /** Genera una marca de tiempo legible con fecha, hora y zona horaria local. */
@@ -804,6 +808,7 @@
         aplicarTextos('menu', franjaMenu);
         await aplicarTextosIndex();
         aplicarTextos('GUI', document.body);
+        aplicarFondoHexCentral();
         if (indiceTextoActual) {
           aplicarTextos(indiceTextoActual, lienzo);
           aplicarTituloContenido(indiceTextoActual);
@@ -822,6 +827,150 @@
   });
 
   // ---------------------------------------------------------------
+  // Animaciones del hexágono central
+  // ---------------------------------------------------------------
+  const capaAnimacion = document.querySelector('.hex-animacion');
+  const cacheSvgAnimacion = new Map(); // URL -> texto SVG
+  const cacheEsSvg = new Map();        // URL -> boolean (es un SVG válido)
+
+  /** Config de animación desde config.json (ruta de la playlist + timeout). */
+  async function obtenerConfigAnimacion() {
+    const config = await obtenerConfig();
+    const anim = config.animation || {};
+    return {
+      playlist: anim.playlist || '/res/anim/playlist.json',
+      timeout: typeof anim.timeout === 'number' ? anim.timeout : 7,
+    };
+  }
+
+  /** Comprueba (cacheando) si una URL responde con un SVG válido. */
+  async function esSvg(url) {
+    if (cacheEsSvg.has(url)) return cacheEsSvg.get(url);
+    let resultado = false;
+    try {
+      const respuesta = await fetch(url);
+      if (respuesta.ok) {
+        const tipo = (respuesta.headers.get('Content-Type') || '').toLowerCase();
+        if (tipo.includes('svg')) {
+          resultado = true;
+        } else {
+          const texto = await respuesta.text();
+          resultado = /^\s*(<\?xml[^>]*\?>\s*)?<svg[\s>]/i.test(texto);
+        }
+      }
+    } catch (error) {
+      resultado = false;
+    }
+    cacheEsSvg.set(url, resultado);
+    return resultado;
+  }
+
+  /**
+   * Resuelve el path de un recurso SVG con el fallback i18n:
+   * idioma activo → idioma predeterminado → base (sin sufijo).
+   * Usado por las animaciones del hexágono central y por su fondo.
+   */
+  async function resolverPathI18n(path) {
+    const coincidencia = path.match(/\.[^.]+$/);
+    const base = coincidencia ? path.slice(0, -coincidencia[0].length) : path;
+    const ext = coincidencia ? coincidencia[0] : '';
+    const candidatos = [];
+    if (i18n.idiomaActivo) candidatos.push(`${base}_${i18n.idiomaActivo}${ext}`);
+    if (i18n.idiomaPredeterminado && i18n.idiomaPredeterminado !== i18n.idiomaActivo) {
+      candidatos.push(`${base}_${i18n.idiomaPredeterminado}${ext}`);
+    }
+    candidatos.push(path);
+    for (const candidato of candidatos) {
+      if (await esSvg(candidato)) return candidato;
+    }
+    throw new Error('Ninguna versión SVG disponible para ' + path);
+  }
+
+  /** Aplica el fondo del hexágono central según el idioma (con fallback). */
+  async function aplicarFondoHexCentral() {
+    const useFondo = document.querySelector('.hex-fondo use');
+    if (!useFondo) return;
+    try {
+      const path = await resolverPathI18n('res/GUI/hexagono_central_fondo.svg');
+      useFondo.setAttribute('href', path + '#hexagono');
+    } catch (error) {
+      console.warn('Fondo del hexágono central no disponible:', error);
+    }
+  }
+
+  /** Carga (cacheando) el texto SVG de una URL. */
+  async function cargarSvgAnimacion(url) {
+    if (cacheSvgAnimacion.has(url)) return cacheSvgAnimacion.get(url);
+    const respuesta = await fetch(url);
+    if (!respuesta.ok) throw new Error('No se pudo cargar ' + url);
+    const texto = await respuesta.text();
+    cacheSvgAnimacion.set(url, texto);
+    return texto;
+  }
+
+  /** Resuelve cuando termina la animación (SMIL/CSS) o vence el timeout. */
+  function esperarFinAnimacion(svg, timeoutSegundos) {
+    return new Promise((resolve) => {
+      let resuelto = false;
+      const fin = () => {
+        if (!resuelto) {
+          resuelto = true;
+          resolve();
+        }
+      };
+      svg.addEventListener('endEvent', fin);
+      svg.addEventListener('animationend', fin);
+      setTimeout(fin, timeoutSegundos * 1000);
+    });
+  }
+
+  const dormir = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+  /** Muestra una animación en la capa del hexágono central. */
+  async function reproducirAnimacion(item, timeout) {
+    const url = await resolverPathI18n(item.path);
+    const texto = await cargarSvgAnimacion(url);
+    capaAnimacion.innerHTML = texto;
+    const svg = capaAnimacion.querySelector('svg');
+    if (!svg) return;
+    await esperarFinAnimacion(svg, timeout);
+  }
+
+  /** Loop continuo de la playlist de animaciones. */
+  async function iniciarLoopAnimaciones() {
+    try {
+      const cfg = await obtenerConfigAnimacion();
+      const respuesta = await fetch(cfg.playlist);
+      if (!respuesta.ok) throw new Error('No se pudo cargar la playlist de animaciones.');
+      const datos = await respuesta.json();
+      const delay = typeof datos.delay === 'number' ? datos.delay : 0;
+      const playlist = datos.playlist || [];
+      if (!playlist.length) return;
+
+      const cooldownFallo = 1; // segundos si una animación no está disponible
+      const pausaMinima = 0.1; // segundos mínimos entre iteraciones (cede al event loop)
+
+      while (true) {
+        for (const item of playlist) {
+          if (!item || item.tipo !== 'SVG' || !item.path) continue;
+          let fallo = false;
+          try {
+            await reproducirAnimacion(item, cfg.timeout);
+          } catch (error) {
+            fallo = true;
+            console.warn('Animación no disponible:', item.path, error);
+          }
+          capaAnimacion.innerHTML = '';
+          const pausa = fallo ? cooldownFallo : Math.max(delay, pausaMinima);
+          await dormir(pausa * 1000);
+        }
+      }
+    } catch (error) {
+      console.error('No se pudo iniciar las animaciones:', error);
+    }
+  }
+
+  // ---------------------------------------------------------------
   // Arranque
   // ---------------------------------------------------------------
   // Se espera a que i18n inicialice antes de cargar navegación y contenido
@@ -832,5 +981,7 @@
     aplicarTextos('GUI', document.body);
     marcarIdiomaActivo();
     mostrarContenido({ destino: 'content/inicio.html', texto: 'Inicio' });
+    aplicarFondoHexCentral();
+    iniciarLoopAnimaciones();
   });
 })();

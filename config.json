@@ -1,5 +1,9 @@
 {
   "languageDefault": "es",
+  "animation": {
+    "playlist": "/res/anim/playlist.json",
+    "timeout": 19
+  },
   "emailjs": {
     "serviceId": "service_info_feroldev",
     "templateId": "feroldev_web_contacto",
